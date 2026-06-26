@@ -1,0 +1,4 @@
+RUN_ID=20260614_211727_quantum_final_mitop4_qae
+OPTUNA_ROOT=/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/optuna_results
+BEST_PARAMS_COUNT=1
+FINISHED_AT=2026-06-14T21:42:11+00:00

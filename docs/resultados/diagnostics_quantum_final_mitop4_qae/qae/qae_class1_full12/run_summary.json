@@ -1,0 +1,65 @@
+{
+  "force_reexport_full_splits_after_monoclass_training": true,
+  "note": "AE trained on one class; full train/val/test exported for downstream.",
+  "train_class": "1",
+  "best_epoch": 49,
+  "best_val_loss": 0.6399256881078085,
+  "selected_channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "n": 354,
+      "loss": 0.5652148629312461,
+      "mse": 0.5652148585535038,
+      "mae": 0.597074031829834,
+      "rmse": 0.7448502324395261,
+      "mse_label0": 0.5914239695627396,
+      "mae_label0": 0.6183760906463345,
+      "mse_label1": 0.5226978562496326,
+      "mae_label1": 0.5625173586386222
+    },
+    {
+      "split": "val",
+      "n": 75,
+      "loss": 0.6399256626764933,
+      "mse": 0.6399256761868795,
+      "mae": 0.6407880286375681,
+      "rmse": 0.7927823948860169,
+      "mse_label0": 0.613569326857303,
+      "mae_label0": 0.6287133440058282,
+      "mse_label1": 0.6841666911329541,
+      "mae_label1": 0.6610562492694173
+    },
+    {
+      "split": "test",
+      "n": 76,
+      "loss": 0.5953833649032995,
+      "mse": 0.5953833617662129,
+      "mae": 0.6183500305602425,
+      "rmse": 0.7651841432640427,
+      "mse_label0": 0.5565564454870021,
+      "mae_label0": 0.5990912838185087,
+      "mse_label1": 0.6583097433221752,
+      "mae_label1": 0.6495624821761559
+    }
+  ],
+  "embedding_exports": {
+    "train": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220315_qae_class1_full12_class1_full12_val_loss/embeddings_train.npz",
+    "val": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220315_qae_class1_full12_class1_full12_val_loss/embeddings_val.npz",
+    "test": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220315_qae_class1_full12_class1_full12_val_loss/embeddings_test.npz"
+  },
+  "backup_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220315_qae_class1_full12_class1_full12_val_loss/backup_before_force_full_split_reexport"
+}

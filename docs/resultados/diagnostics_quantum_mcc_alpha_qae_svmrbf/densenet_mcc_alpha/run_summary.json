@@ -1,0 +1,97 @@
+{
+  "best_epoch": 12,
+  "best_val_loss": 0.3085467517375946,
+  "best_rank": [
+    0.1687209710502682,
+    0.44,
+    0.477414587059544,
+    0.5668693009118542,
+    -0.3085467517375946
+  ],
+  "selection_mode": "val_mcc_rank",
+  "selection_order": "val_mcc -> val_f1 -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "selected_channels": [
+    2,
+    5,
+    10,
+    11
+  ],
+  "input_channels": 4,
+  "eval_splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "n": 354,
+      "accuracy": 0.6949152542372882,
+      "precision": 0.5985401459854015,
+      "sensitivity": 0.6074074074074074,
+      "specificity": 0.7488584474885844,
+      "f1": 0.6029411764705882,
+      "mcc": 0.3552818257968094,
+      "tn": 164,
+      "fp": 55,
+      "fn": 53,
+      "tp": 82,
+      "roc_auc": 0.7568746829020803,
+      "pr_auc": 0.6581844973292579,
+      "loss": 0.22287946129622666
+    },
+    {
+      "split": "val",
+      "n": 75,
+      "accuracy": 0.6266666666666667,
+      "precision": 0.5,
+      "sensitivity": 0.39285714285714285,
+      "specificity": 0.7659574468085106,
+      "f1": 0.44,
+      "mcc": 0.1687209710502682,
+      "tn": 36,
+      "fp": 11,
+      "fn": 17,
+      "tp": 11,
+      "roc_auc": 0.5668693009118542,
+      "pr_auc": 0.477414587059544,
+      "loss": 0.3085467517375946
+    },
+    {
+      "split": "test",
+      "n": 76,
+      "accuracy": 0.5131578947368421,
+      "precision": 0.3181818181818182,
+      "sensitivity": 0.2413793103448276,
+      "specificity": 0.6808510638297872,
+      "f1": 0.27450980392156865,
+      "mcc": -0.08330090448562726,
+      "tn": 32,
+      "fp": 15,
+      "fn": 22,
+      "tp": 7,
+      "roc_auc": 0.4695524578136464,
+      "pr_auc": 0.4339865949152584,
+      "loss": 0.2928834080696106
+    }
+  ],
+  "figure_paths": [
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/history_loss_metrics_lr.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/history_loss_metrics_lr.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/confusion_matrices_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/confusion_matrices_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/roc_pr_curves_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/roc_pr_curves_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/probability_histograms_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06/figures/probability_histograms_train_val_test.pdf"
+  ],
+  "tensorboard_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/tensorboard/final_mitop4_mcc_alpha03_06",
+  "anti_leakage_notes": [
+    "Channel statistics and selection were fitted on train only.",
+    "DenseNet conv0 was adapted to quantum channel count; quantum channels were not packed as RGB.",
+    "Checkpoint and early stopping used validation-only ranking.",
+    "Scheduler monitored validation loss only.",
+    "Test was evaluated only if --eval-test-final was passed.",
+    "TensorBoard, figures, embeddings/SVM, Grad-CAM and bootstrap are post-hoc reporting only."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-06-01T17:44:11+00:00",
+  "script": "/content/qcnn_colab_package/scripts/analyze_grouped_densenet_aug_final_suite.py",
+  "output_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug_analysis/20260601_grouped_densenet_aug_final_200e_analysis",
+  "manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+  "runs": [
+    {
+      "key": "no_aug",
+      "label": "Sin augmentacion",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_170520_no_aug_colab_final_200e_no_aug"
+    },
+    {
+      "key": "online_aug",
+      "label": "Augmentacion online",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_170934_online_aug_colab_final_200e_online_aug"
+    },
+    {
+      "key": "offline_classic_aug",
+      "label": "Augmentacion offline clasica",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_171549_offline_classic_aug_colab_final_200e_offline_classic_aug"
+    },
+    {
+      "key": "offline_minority_balance_aug",
+      "label": "Balanceo minoritario offline",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_172949_offline_minority_balance_aug_colab_final_200e_offline_minority_balance_aug"
+    }
+  ],
+  "guardrails": {
+    "split_recreated": false,
+    "test_selection": false,
+    "test_usage": "final reporting only; SVM test after train-fit and validation selection",
+    "gradcam_target_layer": "densenet.features.denseblock4",
+    "gradcam_class_policy": "predicted_class",
+    "densenet_is_2d_cnn": true,
+    "3d_plots_are_projections": true
+  }
+}

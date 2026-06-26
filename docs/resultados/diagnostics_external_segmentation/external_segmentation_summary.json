@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-06-01T16:07:10+02:00",
+  "repo_root": "/home/boyanova/joana/servidor/Dev/qcnn",
+  "image_root": "/home/boyanova/joana/servidor/Datos/malignant_lesions_foraug",
+  "mask_root": "",
+  "segmentation_root": "/home/boyanova/joana/servidor/Datos/segmentacion_resultados",
+  "split_path": "data_splits/grouped_split_20260523_161200.csv",
+  "mask_threshold": 10,
+  "total_rows": 663,
+  "by_source": {
+    "external_malignant_lesions_foraug": {
+      "rows": 158,
+      "images_present": 158,
+      "image_read_errors": 0,
+      "masks_present": 0,
+      "masks_missing_or_not_provided": 158,
+      "mask_read_errors": 0,
+      "empty_masks": 0,
+      "dimension_mismatches": 0,
+      "image_extensions": {
+        ".jpeg": 1,
+        ".jpg": 157
+      },
+      "image_modes": {
+        "RGB": 158
+      },
+      "mask_modes": {
+        "": 158
+      },
+      "splits": {
+        "": 158
+      }
+    },
+    "principal_segmentation_resultados": {
+      "rows": 505,
+      "images_present": 505,
+      "image_read_errors": 0,
+      "masks_present": 505,
+      "masks_missing_or_not_provided": 0,
+      "mask_read_errors": 0,
+      "empty_masks": 0,
+      "dimension_mismatches": 0,
+      "image_extensions": {
+        ".jpg": 505
+      },
+      "image_modes": {
+        "RGB": 505
+      },
+      "mask_modes": {
+        "RGB": 505
+      },
+      "splits": {
+        "test": 76,
+        "train": 354,
+        "val": 75
+      }
+    }
+  },
+  "duplicate_record_count": 0,
+  "duplicates_by_type": {},
+  "principal_group_leakage_check": {
+    "crossed_group_count": 0,
+    "crossed_groups_preview": {}
+  },
+  "anti_leakage": "This audit does not train, tune, copy raw data, use DenseNet test results, or convert external malignant labels into advanced/non-advanced labels."
+}

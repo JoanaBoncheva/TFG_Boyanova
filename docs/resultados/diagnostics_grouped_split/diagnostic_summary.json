@@ -1,0 +1,627 @@
+{
+  "curve_stats": {
+    "densenet0": {
+      "best_val_f1_epoch": 202,
+      "best_val_f1": 0.6792452830188679,
+      "best_val_f1_val_loss": 0.0293926908075809,
+      "best_val_f1_val_mcc": 0.5067927641305429,
+      "best_val_loss_epoch": 58,
+      "best_val_loss": 0.0238097977886597,
+      "best_val_loss_val_f1": 0.6666666666666666,
+      "first": {
+        "train_loss": 0.0795448190916729,
+        "val_loss": 0.0743927582105,
+        "val_f1": 0.5684210526315789,
+        "val_mcc": 0.1774091147931931
+      },
+      "last": {
+        "train_loss": 0.0257587368668472,
+        "val_loss": 0.0276620703935623,
+        "val_f1": 0.5970149253731343,
+        "val_mcc": 0.3001571302838903
+      },
+      "tail30_mean": {
+        "train_loss": 0.02448113424963928,
+        "val_loss": 0.03140945317678977,
+        "val_f1": 0.5555662348775298,
+        "val_mcc": 0.23873114843957663
+      },
+      "tail30_std": {
+        "train_loss": 0.0032013505158282347,
+        "val_loss": 0.004279333045622298,
+        "val_f1": 0.05599459034722543,
+        "val_mcc": 0.07821954370592375
+      },
+      "range": {
+        "train_loss": [
+          0.0191490366570862,
+          0.0795448190916729
+        ],
+        "val_loss": [
+          0.0238097977886597,
+          0.0743927582105
+        ],
+        "val_f1": [
+          0.3255813953488372,
+          0.6792452830188679
+        ],
+        "val_mcc": [
+          0.0290900024036654,
+          0.5067927641305429
+        ]
+      }
+    },
+    "clahe_densenet0": {
+      "best_val_f1_epoch": 76,
+      "best_val_f1": 0.7164179104477612,
+      "best_val_f1_val_loss": 0.0258908586204052,
+      "best_val_f1_val_mcc": 0.5208609025514568,
+      "best_val_loss_epoch": 80,
+      "best_val_loss": 0.0251654730737209,
+      "best_val_loss_val_f1": 0.676056338028169,
+      "first": {
+        "train_loss": 0.0870362455393635,
+        "val_loss": 0.072742191851139,
+        "val_f1": 0.5052631578947369,
+        "val_mcc": -0.090490555196528
+      },
+      "last": {
+        "train_loss": 0.0268667152540831,
+        "val_loss": 0.027669639835755,
+        "val_f1": 0.6027397260273972,
+        "val_mcc": 0.2925969387941234
+      },
+      "tail30_mean": {
+        "train_loss": 0.025196478456581437,
+        "val_loss": 0.0309526645723316,
+        "val_f1": 0.5564276349910017,
+        "val_mcc": 0.25137503163459163
+      },
+      "tail30_std": {
+        "train_loss": 0.0030113755587564957,
+        "val_loss": 0.0024830063534605185,
+        "val_f1": 0.04070640452933614,
+        "val_mcc": 0.06436755734298522
+      },
+      "range": {
+        "train_loss": [
+          0.0184415654821247,
+          0.0870362455393635
+        ],
+        "val_loss": [
+          0.0251654730737209,
+          0.072742191851139
+        ],
+        "val_f1": [
+          0.4285714285714285,
+          0.7164179104477612
+        ],
+        "val_mcc": [
+          -0.090490555196528,
+          0.5208609025514568
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "densenet0": {
+      "train": {
+        "accuracy": 0.8954802259887006,
+        "precision": 0.8828125,
+        "sensitivity": 0.837037037037037,
+        "specificity": 0.9315068493150684,
+        "f1": 0.8593155893536122,
+        "mcc": 0.7769595504491675,
+        "roc_auc": 0.9583629291391849,
+        "pr_auc": 0.9312779153258935,
+        "tn": 204,
+        "fp": 15,
+        "fn": 22,
+        "tp": 113,
+        "loss": 0.013998999036743311
+      },
+      "val": {
+        "accuracy": 0.7733333333333333,
+        "precision": 0.72,
+        "sensitivity": 0.6428571428571429,
+        "specificity": 0.851063829787234,
+        "f1": 0.6792452830188679,
+        "mcc": 0.5067927641305429,
+        "roc_auc": 0.756838905775076,
+        "pr_auc": 0.6495762946315282,
+        "tn": 40,
+        "fp": 7,
+        "fn": 10,
+        "tp": 18,
+        "loss": 0.02939269080758095
+      },
+      "test": {
+        "accuracy": 0.75,
+        "precision": 0.7083333333333334,
+        "sensitivity": 0.5862068965517241,
+        "specificity": 0.851063829787234,
+        "f1": 0.6415094339622641,
+        "mcc": 0.45697352439897193,
+        "roc_auc": 0.7630227439471754,
+        "pr_auc": 0.684941709356616,
+        "tn": 40,
+        "fp": 7,
+        "fn": 12,
+        "tp": 17,
+        "loss": 0.028206494097646913
+      }
+    },
+    "clahe_densenet0": {
+      "train": {
+        "accuracy": 0.827683615819209,
+        "precision": 0.7126436781609196,
+        "sensitivity": 0.9185185185185185,
+        "specificity": 0.771689497716895,
+        "f1": 0.8025889967637541,
+        "mcc": 0.6705915303791234,
+        "roc_auc": 0.949805513275833,
+        "pr_auc": 0.9315329578914897,
+        "tn": 169,
+        "fp": 50,
+        "fn": 11,
+        "tp": 124,
+        "loss": 0.014109927550547541
+      },
+      "val": {
+        "accuracy": 0.7466666666666667,
+        "precision": 0.6153846153846154,
+        "sensitivity": 0.8571428571428571,
+        "specificity": 0.6808510638297872,
+        "f1": 0.7164179104477612,
+        "mcc": 0.5208609025514568,
+        "roc_auc": 0.7370820668693009,
+        "pr_auc": 0.6531119868300134,
+        "tn": 32,
+        "fp": 15,
+        "fn": 4,
+        "tp": 24,
+        "loss": 0.0258908586204052
+      },
+      "test": {
+        "accuracy": 0.6578947368421053,
+        "precision": 0.5483870967741935,
+        "sensitivity": 0.5862068965517241,
+        "specificity": 0.7021276595744681,
+        "f1": 0.5666666666666667,
+        "mcc": 0.28500830718899006,
+        "roc_auc": 0.7424798239178284,
+        "pr_auc": 0.6202338681544179,
+        "tn": 33,
+        "fp": 14,
+        "fn": 12,
+        "tp": 17,
+        "loss": 0.024445121715727606
+      }
+    }
+  },
+  "error_summary": {
+    "test_counts_by_error_type": {
+      "TN": 40,
+      "TP": 17,
+      "FN": 12,
+      "FP": 7
+    },
+    "most_uncertain_refs": [
+      {
+        "ref": "968073-070710-300481-01",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.49865269660949707,
+        "error_type": "FN"
+      },
+      {
+        "ref": "880287-141008-300481-03",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.5019280910491943,
+        "error_type": "TP"
+      },
+      {
+        "ref": "810091-141210-300481-03",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.5067194104194641,
+        "error_type": "TP"
+      },
+      {
+        "ref": "1337634_300481_1-9-2020_IMG_0199",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.509305477142334,
+        "error_type": "TP"
+      },
+      {
+        "ref": "175394-260510-300481-02",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.5114401578903198,
+        "error_type": "TP"
+      },
+      {
+        "ref": "1289249_300481_14-12-2020_DSC_0167",
+        "label": 0,
+        "pred": 0,
+        "prob_class_1": 0.4863702058792114,
+        "error_type": "TN"
+      },
+      {
+        "ref": "133662-290208-300481-02",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5156658887863159,
+        "error_type": "FP"
+      },
+      {
+        "ref": "704344-210404-02-00300481",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.482827752828598,
+        "error_type": "FN"
+      },
+      {
+        "ref": "261329-120810-300481-02",
+        "label": 0,
+        "pred": 0,
+        "prob_class_1": 0.4827784597873688,
+        "error_type": "TN"
+      },
+      {
+        "ref": "198953-130707-02-300481",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.5173147916793823,
+        "error_type": "TP"
+      },
+      {
+        "ref": "675799-290104-03-00300481",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5188196301460266,
+        "error_type": "FP"
+      },
+      {
+        "ref": "521325_300481_20-5-2022_DSC_0245",
+        "label": 1,
+        "pred": 1,
+        "prob_class_1": 0.5193986892700195,
+        "error_type": "TP"
+      },
+      {
+        "ref": "657656-240702-01-00300481",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5213013291358948,
+        "error_type": "FP"
+      },
+      {
+        "ref": "118323-080317-300481(1)",
+        "label": 0,
+        "pred": 0,
+        "prob_class_1": 0.47697195410728455,
+        "error_type": "TN"
+      },
+      {
+        "ref": "586695-260105-01-300481",
+        "label": 0,
+        "pred": 0,
+        "prob_class_1": 0.4737706184387207,
+        "error_type": "TN"
+      }
+    ],
+    "most_confident_error_refs": [
+      {
+        "ref": "198953-280611-300481-01",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.32929226756095886,
+        "error_type": "FN"
+      },
+      {
+        "ref": "133662-290208-300481-01",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.6419274806976318,
+        "error_type": "FP"
+      },
+      {
+        "ref": "1370548_300481_31-3-2021_DSC_0079",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.3609975278377533,
+        "error_type": "FN"
+      },
+      {
+        "ref": "718988-050504-02-00300481",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.36805009841918945,
+        "error_type": "FN"
+      },
+      {
+        "ref": "1344997_300481_19-10-2020_DSC_0214",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.3713882565498352,
+        "error_type": "FN"
+      },
+      {
+        "ref": "197581_300481_24-5-2022_P1012072",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.40393659472465515,
+        "error_type": "FN"
+      },
+      {
+        "ref": "547111-110203-01-00300481",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.4150001108646393,
+        "error_type": "FN"
+      },
+      {
+        "ref": "1344997_300481_25-9-2020_DSC_0038",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.4230274260044098,
+        "error_type": "FN"
+      },
+      {
+        "ref": "235040-300311-300481-01",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.43184158205986023,
+        "error_type": "FN"
+      },
+      {
+        "ref": "7405-030904-01-00300481",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.43456849455833435,
+        "error_type": "FN"
+      },
+      {
+        "ref": "197581_300481_8-6-2022_DSC_0045",
+        "label": 1,
+        "pred": 0,
+        "prob_class_1": 0.44285494089126587,
+        "error_type": "FN"
+      },
+      {
+        "ref": "39555-161208-300481-01",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5476313829421997,
+        "error_type": "FP"
+      },
+      {
+        "ref": "531249-040309-300450-02",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.535069465637207,
+        "error_type": "FP"
+      },
+      {
+        "ref": "935656_300427_7-5-2018_DSC_0407",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5321434736251831,
+        "error_type": "FP"
+      },
+      {
+        "ref": "657656-240702-01-00300481",
+        "label": 0,
+        "pred": 1,
+        "prob_class_1": 0.5213013291358948,
+        "error_type": "FP"
+      }
+    ],
+    "group_metadata_summaries": {
+      "group_id": [
+        {
+          "group_id": "133662",
+          "n": 2,
+          "errors": 2,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.5787966847419739
+        },
+        {
+          "group_id": "197581",
+          "n": 2,
+          "errors": 2,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.4233957529067993
+        },
+        {
+          "group_id": "1344997",
+          "n": 3,
+          "errors": 2,
+          "error_rate": 0.6666666666666666,
+          "mean_prob_class_1": 0.5000922083854675
+        },
+        {
+          "group_id": "1370548",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.3609975278377533
+        },
+        {
+          "group_id": "235040",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.43184158205986023
+        },
+        {
+          "group_id": "531249",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.535069465637207
+        },
+        {
+          "group_id": "547111",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.4150001108646393
+        },
+        {
+          "group_id": "657656",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.5213013291358948
+        },
+        {
+          "group_id": "675799",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.5188196301460266
+        },
+        {
+          "group_id": "704344",
+          "n": 1,
+          "errors": 1,
+          "error_rate": 1.0,
+          "mean_prob_class_1": 0.482827752828598
+        }
+      ],
+      "stage": [
+        {
+          "stage": 2,
+          "n": 29,
+          "errors": 12,
+          "error_rate": 0.41379310344827586,
+          "mean_prob_class_1": 0.4994325637817383
+        },
+        {
+          "stage": 1,
+          "n": 47,
+          "errors": 7,
+          "error_rate": 0.14893617021276595,
+          "mean_prob_class_1": 0.40478548407554626
+        }
+      ],
+      "sexo": [
+        {
+          "sexo": 1,
+          "n": 47,
+          "errors": 11,
+          "error_rate": 0.23404255319148937,
+          "mean_prob_class_1": 0.44461590051651
+        },
+        {
+          "sexo": 2,
+          "n": 29,
+          "errors": 8,
+          "error_rate": 0.27586206896551724,
+          "mean_prob_class_1": 0.43487972021102905
+        }
+      ],
+      "hosp_clin": [
+        {
+          "hosp_clin": 1,
+          "n": 76,
+          "errors": 19,
+          "error_rate": 0.25,
+          "mean_prob_class_1": 0.4409008026123047
+        }
+      ],
+      "edad_bin": [
+        {
+          "edad_bin": "(-0.001, 50.0]",
+          "n": 5,
+          "errors": 2,
+          "error_rate": 0.4
+        },
+        {
+          "edad_bin": "(50.0, 60.0]",
+          "n": 16,
+          "errors": 5,
+          "error_rate": 0.3125
+        },
+        {
+          "edad_bin": "(60.0, 70.0]",
+          "n": 16,
+          "errors": 5,
+          "error_rate": 0.3125
+        },
+        {
+          "edad_bin": "(70.0, 80.0]",
+          "n": 24,
+          "errors": 3,
+          "error_rate": 0.125
+        },
+        {
+          "edad_bin": "(80.0, 120.0]",
+          "n": 15,
+          "errors": 4,
+          "error_rate": 0.26666666666666666
+        }
+      ]
+    }
+  },
+  "threshold_exploration_best_val_f1": {
+    "threshold": 0.5,
+    "accuracy": 0.7733333333333333,
+    "precision": 0.72,
+    "sensitivity": 0.6428571428571429,
+    "specificity": 0.851063829787234,
+    "f1": 0.6792452830188679,
+    "mcc": 0.5067927641305429,
+    "roc_auc": 0.756838905775076,
+    "pr_auc": 0.6495762946315282,
+    "tn": 40.0,
+    "fp": 7.0,
+    "fn": 10.0,
+    "tp": 18.0
+  },
+  "threshold_exploration_best_val_mcc": {
+    "threshold": 0.5,
+    "accuracy": 0.7733333333333333,
+    "precision": 0.72,
+    "sensitivity": 0.6428571428571429,
+    "specificity": 0.851063829787234,
+    "f1": 0.6792452830188679,
+    "mcc": 0.5067927641305429,
+    "roc_auc": 0.756838905775076,
+    "pr_auc": 0.6495762946315282,
+    "tn": 40.0,
+    "fp": 7.0,
+    "fn": 10.0,
+    "tp": 18.0
+  },
+  "figures": [
+    "clahe_densenet0_confusion_matrix_test.pdf",
+    "clahe_densenet0_confusion_matrix_test.png",
+    "clahe_densenet0_loss_curve.pdf",
+    "clahe_densenet0_loss_curve.png",
+    "clahe_densenet0_val_metrics_curve.pdf",
+    "clahe_densenet0_val_metrics_curve.png",
+    "comparison_pr_test.pdf",
+    "comparison_pr_test.png",
+    "comparison_roc_test.pdf",
+    "comparison_roc_test.png",
+    "comparison_val_f1.pdf",
+    "comparison_val_f1.png",
+    "comparison_val_mcc.pdf",
+    "comparison_val_mcc.png",
+    "densenet0_confusion_matrix_test.pdf",
+    "densenet0_confusion_matrix_test.png",
+    "densenet0_error_examples_grid.pdf",
+    "densenet0_error_examples_grid.png",
+    "densenet0_loss_curve.pdf",
+    "densenet0_loss_curve.png",
+    "densenet0_probability_histogram_test.pdf",
+    "densenet0_probability_histogram_test.png",
+    "densenet0_val_metrics_curve.pdf",
+    "densenet0_val_metrics_curve.png"
+  ]
+}

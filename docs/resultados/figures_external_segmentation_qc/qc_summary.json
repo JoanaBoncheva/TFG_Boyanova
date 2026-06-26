@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-06-01T16:07:12+02:00",
+  "manifest": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/diagnostics_external_segmentation/external_segmentation_manifest.csv",
+  "source_dataset": "principal_segmentation_resultados",
+  "eligible_rows": 505,
+  "selected_cases": 6,
+  "seed": 20260601,
+  "figures": [
+    "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/figures_external_segmentation_qc/qc_image_mask_overlay_cases.png",
+    "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/figures_external_segmentation_qc/qc_image_size_distribution.png",
+    "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/figures_external_segmentation_qc/qc_mask_area_distribution.png"
+  ],
+  "selected_cases_csv": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/figures_external_segmentation_qc/qc_selected_cases.csv",
+  "bounded_output": "No mass export; max cases controlled by --max-cases."
+}

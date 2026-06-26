@@ -1,0 +1,6 @@
+artifact,role
+reconstruction_metrics_train_val_test.csv,downstream_features
+reconstruction_errors_all_splits.csv,downstream_features
+embeddings_train.npz,downstream_features
+embeddings_val.npz,downstream_features
+embeddings_test.npz,downstream_features

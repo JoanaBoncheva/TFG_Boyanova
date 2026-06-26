@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-06-01T16:07:10+02:00",
+  "manifest": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/diagnostics_external_segmentation/external_segmentation_manifest.csv",
+  "output_dir": "docs/auditoria/diagnostics_external_segmentation/train_dry_run",
+  "epochs": 1,
+  "batch_size": 2,
+  "image_size": 256,
+  "source_dataset": "principal_segmentation_resultados",
+  "dry_run": true,
+  "smoke": false,
+  "max_smoke_batches": 2,
+  "counts": {
+    "selected_total": 505,
+    "train": 354,
+    "val": 75,
+    "test_reserved_not_used": 76,
+    "labels_train": {
+      "0": 219,
+      "1": 135
+    },
+    "labels_val": {
+      "0": 47,
+      "1": 28
+    }
+  },
+  "official_split_required_for_principal": "data_splits/grouped_split_20260523_161200.csv",
+  "anti_leakage": "Train/val are read from manifest split labels. Test rows are counted but not loaded for training or selection. DenseNet augmentation results are not used."
+}

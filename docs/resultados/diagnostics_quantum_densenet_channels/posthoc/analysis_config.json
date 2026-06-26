@@ -1,0 +1,11 @@
+{
+  "runs": [
+    {
+      "key": "quantum_densenet_topk4_fixed_focal_valf1",
+      "path": "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1"
+    }
+  ],
+  "allow_test_analysis": true,
+  "gradcam_split": "val",
+  "posthoc_only": true
+}

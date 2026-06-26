@@ -1,0 +1,2 @@
+model_key,embedding_dim,n_images
+quantum_densenet_mitop4_mcc_alpha03_06,1024,505

@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-06-02T22:58:21+02:00",
+  "suite_zip": "/home/boyanova/joana/servidor/Dev/qcnn/training_augmentedcolab/final_grouped_densenet_aug-20260602T134009Z-3-001.zip",
+  "analysis_zip": "/home/boyanova/joana/servidor/Dev/qcnn/training_augmentedcolab/final_grouped_densenet_aug_analysis-20260602T134013Z-3-001.zip",
+  "output_dir": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/figures_colab_final_review/augmentacion_final_mask_gradcam",
+  "diagnostics_dir": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/diagnostics_aug_final_colab/mask_gradcam_augmented",
+  "target_layer": "densenet.features.denseblock4",
+  "gradcam_class_policy": "predicted_class",
+  "target_size": 128,
+  "device": "cpu",
+  "strategies": [
+    "no_aug",
+    "online_aug",
+    "offline_classic_aug",
+    "offline_minority_balance_aug"
+  ],
+  "rows_generated": 40,
+  "figures_generated": 88,
+  "methodological_note": "Post-hoc descriptive Grad-CAM with original irregular mask contour. These figures are not used for model selection, threshold selection, or test-time tuning."
+}

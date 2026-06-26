@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-06-01T17:04:58+00:00",
+  "script": "/content/qcnn_colab_package/scripts/run_grouped_densenet_aug_final_suite.py",
+  "suite_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e",
+  "manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+  "strategies": [
+    "no_aug",
+    "online_aug",
+    "offline_classic_aug",
+    "offline_minority_balance_aug"
+  ],
+  "dry_run": false,
+  "smoke": false,
+  "tensorboard_log": true,
+  "histogram_every": 1,
+  "activation_histogram_batches": 1,
+  "continues_after_failure": true,
+  "test_usage_contract": "test evaluated only inside branch after best validation checkpoint"
+}

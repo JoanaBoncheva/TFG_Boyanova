@@ -1,0 +1,95 @@
+{
+  "recovered_after_torch_load_weights_only_error": true,
+  "best_epoch": 26,
+  "best_val_loss": 0.08045782645543416,
+  "best_rank": [
+    0.5567010309278351,
+    0.12599544169586185,
+    0.4339608730260187,
+    0.5053191489361701,
+    -0.08045782645543416
+  ],
+  "selection_mode": "val_f1_rank",
+  "selection_order": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "selected_channels": [
+    2,
+    5,
+    10,
+    11
+  ],
+  "input_channels": 4,
+  "eval_splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "n": 354,
+      "accuracy": 0.4632768361581921,
+      "precision": 0.4143302180685358,
+      "sensitivity": 0.9851851851851852,
+      "specificity": 0.1415525114155251,
+      "f1": 0.5833333333333334,
+      "mcc": 0.21173139811757033,
+      "tn": 31,
+      "fp": 188,
+      "fn": 2,
+      "tp": 133,
+      "roc_auc": 0.7663115169964486,
+      "pr_auc": 0.661880429236736,
+      "loss": 0.051323437597602606
+    },
+    {
+      "split": "val",
+      "n": 75,
+      "accuracy": 0.4266666666666667,
+      "precision": 0.391304347826087,
+      "sensitivity": 0.9642857142857143,
+      "specificity": 0.10638297872340426,
+      "f1": 0.5567010309278351,
+      "mcc": 0.12599544169586185,
+      "tn": 5,
+      "fp": 42,
+      "fn": 1,
+      "tp": 27,
+      "roc_auc": 0.5053191489361701,
+      "pr_auc": 0.4339608730260187,
+      "loss": 0.08045782645543416
+    },
+    {
+      "split": "test",
+      "n": 76,
+      "accuracy": 0.42105263157894735,
+      "precision": 0.391304347826087,
+      "sensitivity": 0.9310344827586207,
+      "specificity": 0.10638297872340426,
+      "f1": 0.5510204081632653,
+      "mcc": 0.0628562811654726,
+      "tn": 5,
+      "fp": 42,
+      "fn": 2,
+      "tp": 27,
+      "roc_auc": 0.5759354365370506,
+      "pr_auc": 0.43170827036234144,
+      "loss": 0.08644837141036987
+    }
+  ],
+  "figure_paths": [
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/history_loss_metrics_lr.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/history_loss_metrics_lr.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/confusion_matrices_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/confusion_matrices_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/roc_pr_curves_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/roc_pr_curves_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/probability_histograms_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/figures/probability_histograms_train_val_test.pdf"
+  ],
+  "tensorboard_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/tensorboard/final_mitop4_fixed_channels_focal_valf1",
+  "anti_leakage_notes": [
+    "Recovered from existing validation-selected checkpoint.",
+    "No extra training was performed in this recovery cell.",
+    "Test evaluated once after loading best validation checkpoint."
+  ]
+}

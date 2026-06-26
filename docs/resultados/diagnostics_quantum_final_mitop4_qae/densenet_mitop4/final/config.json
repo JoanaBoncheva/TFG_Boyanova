@@ -1,0 +1,178 @@
+{
+  "quantum_root": "/content/qcnn_quantum_final_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604",
+  "quantum_manifest": "/content/qcnn_quantum_final_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604/quantum_manifest.csv",
+  "output_root": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results",
+  "tag": "final_mitop4_fixed_channels_focal_valf1",
+  "model_key": "quantum_densenet_mitop4_fixed_focal_valf1",
+  "params_json": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/optuna_results/20260614_211753_quantum_densenet_list_mitop4_fixed_channels_focal_cv_valf1/best_params.json",
+  "epochs": 200,
+  "batch_size": 32,
+  "learning_rate": 0.000995055107301809,
+  "weight_decay": 0.0009965066744753606,
+  "dropout_rate": 0.6043496750624069,
+  "loss": "focal",
+  "focal_alpha": 0.9,
+  "focal_gamma": 1.5,
+  "selection_mode": "val_f1_rank",
+  "patience": 25,
+  "lr_patience": 10,
+  "lr_factor": 0.5,
+  "min_lr": 1e-07,
+  "threshold": 0.5,
+  "seed": 42,
+  "num_workers": 2,
+  "device": "cuda",
+  "channel_mode": "list",
+  "top_k": 4,
+  "channels": "2,5,10,11",
+  "normalization": "train_standardize",
+  "weights": "imagenet",
+  "unfreeze_blocks": 0,
+  "train_conv0": true,
+  "reinit_conv0": true,
+  "limit_train": 0,
+  "limit_val": 0,
+  "limit_test": 0,
+  "dry_run": false,
+  "smoke": false,
+  "smoke_epochs": 1,
+  "smoke_limit_per_split": 4,
+  "allow_training": true,
+  "eval_test_final": true,
+  "tensorboard_log": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/tensorboard/final_mitop4_fixed_channels_focal_valf1",
+  "histogram_every": 1,
+  "activation_histogram_batches": 1,
+  "script": "train_grouped_quantum_densenet_channels.py",
+  "output_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1",
+  "params_source": {
+    "path": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/optuna_results/20260614_211753_quantum_densenet_list_mitop4_fixed_channels_focal_cv_valf1/best_params.json",
+    "payload": {
+      "params": {
+        "dropout_rate": 0.6043496750624069,
+        "learning_rate": 0.000995055107301809,
+        "weight_decay": 0.0009965066744753606,
+        "batch_size": 32,
+        "focal_alpha": 0.9,
+        "focal_gamma": 1.5,
+        "loss": "focal",
+        "channel_mode": "list",
+        "top_k": null,
+        "channels": "2,5,10,11",
+        "normalization": "train_standardize",
+        "weights": "imagenet",
+        "unfreeze_blocks": 0,
+        "train_conv0": true,
+        "reinit_conv0": true
+      },
+      "trial_number": 16,
+      "selection_order": [
+        "val_f1",
+        "val_mcc",
+        "val_pr_auc"
+      ],
+      "selection_criterion": "mean_val_f1_across_groupkfold_then_val_mcc_then_val_pr_auc",
+      "score_definition": "mean_val_f1_across_groupkfold_folds",
+      "val_f1": 0.5636854224894092,
+      "val_mcc": 0.10573911652633218,
+      "val_pr_auc": 0.4576896394917041,
+      "val_roc_auc": 0.556996650924967,
+      "val_loss": 0.0774958742161592,
+      "best_epoch_median": 5,
+      "fold_best_epochs": [
+        5,
+        1,
+        27
+      ],
+      "fold_selected_channels": [
+        [
+          2,
+          5,
+          10,
+          11
+        ],
+        [
+          2,
+          5,
+          10,
+          11
+        ],
+        [
+          2,
+          5,
+          10,
+          11
+        ]
+      ],
+      "test_not_loaded": true
+    },
+    "applied": {
+      "batch_size": 32,
+      "dropout_rate": 0.6043496750624069,
+      "learning_rate": 0.000995055107301809,
+      "weight_decay": 0.0009965066744753606,
+      "loss": "focal",
+      "focal_alpha": 0.9,
+      "focal_gamma": 1.5,
+      "normalization": "train_standardize",
+      "channel_mode": "list",
+      "channels": "2,5,10,11"
+    }
+  },
+  "input_representation": "closed_quantum_feature_maps_direct_channels",
+  "expected_quantum_channels": 12,
+  "expected_input_channels": 4,
+  "selected_channels": [
+    2,
+    5,
+    10,
+    11
+  ],
+  "normalization_contract": "train_standardize; statistics fitted on train only",
+  "densenet_contract": {
+    "architecture": "DenseNet121",
+    "pretrained_backbone": "imagenet",
+    "conv0_in_channels": 4,
+    "conv0_reinitialized": true,
+    "conv0_trainable": true,
+    "unfreeze_blocks": 0,
+    "method_note": "Quantum channels are not RGB; conv0 is adapted instead of pseudo-RGB channel packing."
+  },
+  "split_counts": {
+    "train": 354,
+    "val": 75,
+    "test": 76
+  },
+  "class_counts": {
+    "train": {
+      "0": 219,
+      "1": 135
+    },
+    "val": {
+      "0": 47,
+      "1": 28
+    },
+    "test": {
+      "1": 29,
+      "0": 47
+    }
+  },
+  "group_validation": {
+    "has_group_leakage": false,
+    "crossed_group_examples": {},
+    "group_counts": {
+      "train": 229,
+      "val": 50,
+      "test": 50
+    }
+  },
+  "selection_order": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "selection_contract": {
+    "channel_stats": "train_only",
+    "channel_selection": "train_only",
+    "checkpoint": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+    "scheduler": "validation loss",
+    "early_stopping": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+    "test": "reserved unless --eval-test-final",
+    "posthoc_analysis": "TensorBoard, figures, embeddings/SVM, Grad-CAM and bootstrap are reporting-only and do not reopen model selection."
+  }
+}

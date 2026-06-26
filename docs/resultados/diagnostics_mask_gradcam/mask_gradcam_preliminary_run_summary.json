@@ -1,0 +1,35 @@
+{
+  "mode": "preliminary",
+  "manifest": "docs/auditoria/diagnostics_mask_gradcam/mask_source_manifest.csv",
+  "metric_path": "docs/auditoria/diagnostics_mask_gradcam/mask_gradcam_alignment_metrics.csv",
+  "manifest_summary": {
+    "rows": 505,
+    "ok_crop_match": 505,
+    "low_crop_match": 0,
+    "failed_crop_match": 0,
+    "missing_mask": 0,
+    "empty_mask": 0
+  },
+  "selected_refs": [
+    "61489_300481_2-11-2020_DSC_0086",
+    "1344997_300481_19-10-2020_DSC_0215",
+    "133662-290208-300481-01",
+    "198953-280611-300481-01",
+    "968073-070710-300481-01"
+  ],
+  "metrics_rows": 5,
+  "figures": [
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_61489_300481_2-11-2020_DSC_0086_mask_gradcam.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_61489_300481_2-11-2020_DSC_0086_mask_gradcam.pdf",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_1344997_300481_19-10-2020_DSC_0215_mask_gradcam.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_1344997_300481_19-10-2020_DSC_0215_mask_gradcam.pdf",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_133662-290208-300481-01_mask_gradcam.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_133662-290208-300481-01_mask_gradcam.pdf",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_198953-280611-300481-01_mask_gradcam.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_198953-280611-300481-01_mask_gradcam.pdf",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_968073-070710-300481-01_mask_gradcam.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_968073-070710-300481-01_mask_gradcam.pdf",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_mask_gradcam_preliminary_gallery.png",
+    "docs/auditoria/figures_mask_gradcam/preliminary/densenet0_mask_gradcam_preliminary_gallery.pdf"
+  ]
+}

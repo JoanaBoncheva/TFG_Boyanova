@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "strategy": "ae_external_unsup",
+    "official_manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+    "train_rows_effective": 444,
+    "train_principal_rows": 354,
+    "train_external_rows": 90,
+    "val_rows": 75,
+    "test_reserved_not_used": 76,
+    "train_class_filter": "all",
+    "principal_train_label_counts": {
+      "0": 219,
+      "1": 135
+    },
+    "principal_val_label_counts": {
+      "0": 47,
+      "1": 28
+    },
+    "principal_test_label_counts": {
+      "1": 29,
+      "0": 47
+    },
+    "external_csv_exists": true,
+    "external_candidates": 90,
+    "external_usable": 90,
+    "external_unresolved_or_missing_images": 0,
+    "external_crop_mode": "bbox_from_csv"
+  },
+  "mode": "train",
+  "device": "cuda",
+  "best_epoch": 64,
+  "best_val_loss": 0.011670256555080414,
+  "history_rows": 82,
+  "final_train": {
+    "loss": 0.005843335267592658,
+    "mse": 0.005843335267592658,
+    "mae": 0.05500476575783781,
+    "batches": 14,
+    "n": 444
+  },
+  "final_val": {
+    "loss": 0.011670256555080414,
+    "mse": 0.011670256555080414,
+    "mae": 0.07787307788928349,
+    "batches": 3,
+    "n": 75
+  },
+  "test_final": null,
+  "reconstruction_examples_val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip/reconstruction_examples_val.png",
+  "reconstruction_by_case_exports": {
+    "train": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip/reconstruction_by_case_train.csv",
+    "val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip/reconstruction_by_case_val.csv"
+  },
+  "embedding_exports": {
+    "train": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip/embeddings_train.npz",
+    "val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip/embeddings_val.npz"
+  }
+}

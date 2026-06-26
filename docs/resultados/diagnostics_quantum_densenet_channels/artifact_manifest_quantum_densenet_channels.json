@@ -1,0 +1,86 @@
+{
+  "source_root": "/home/boyanova/joana/servidor/Dev/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1",
+  "optuna_run": "/home/boyanova/joana/servidor/Dev/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/optuna_results/grouped_quantum_densenet_channels/20260612_150527_quantum_densenet_list_topk4_fixed_channels_focal_cv_valf1",
+  "final_run": "/home/boyanova/joana/servidor/Dev/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1",
+  "posthoc_run": "/home/boyanova/joana/servidor/Dev/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/analysis_grouped_quantum_densenet_channels/posthoc_topk4_fixed_channels_focal_valf1",
+  "copied_artifacts": 73,
+  "diagnostics_dir": "docs/auditoria/diagnostics_quantum_densenet_channels",
+  "figures_dir": "docs/auditoria/figures_quantum_densenet_channels",
+  "excluded_by_policy": [
+    "checkpoint_best_val.pt",
+    "model_state.pt",
+    "study.db",
+    "tensorboard event file"
+  ],
+  "artifacts": [
+    {
+      "repo_path": "docs/auditoria/diagnostics_quantum_densenet_channels/channel_selection/quantum_channel_mutual_information_by_channel.csv",
+      "source_path": "generated_local_train_only",
+      "bytes": 2071,
+      "role": "channel_selection_diagnostic"
+    },
+    {
+      "repo_path": "docs/auditoria/diagnostics_quantum_densenet_channels/channel_selection/quantum_channel_mutual_information_long.csv",
+      "source_path": "generated_local_train_only",
+      "bytes": 2447,
+      "role": "channel_selection_diagnostic"
+    },
+    {
+      "repo_path": "docs/auditoria/diagnostics_quantum_densenet_channels/channel_selection/quantum_channel_selection_mi_summary.json",
+      "source_path": "generated_local_train_only",
+      "bytes": 1713,
+      "role": "channel_selection_diagnostic"
+    },
+    {
+      "repo_path": "docs/auditoria/diagnostics_quantum_densenet_channels/channel_selection/quantum_channel_selection_variance_vs_mi.csv",
+      "source_path": "generated_local_train_only",
+      "bytes": 3569,
+      "role": "channel_selection_diagnostic"
+    },
+    {
+      "repo_path": "docs/auditoria/diagnostics_quantum_densenet_channels/channel_selection/quantum_train_channel_image_summaries.csv",
+      "source_path": "generated_local_train_only",
+      "bytes": 1557564,
+      "role": "channel_selection_diagnostic"
+    },
+    {
+      "repo_path": "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_mutual_information_heatmap.png",
+      "source_path": "generated_local_train_only",
+      "bytes": 162839,
+      "role": "channel_selection_figure"
+    },
+    {
+      "repo_path": "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_rank_scatter_variance_vs_mi.png",
+      "source_path": "generated_local_train_only",
+      "bytes": 60172,
+      "role": "channel_selection_figure"
+    },
+    {
+      "repo_path": "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_selection_variance_vs_mi_bars.png",
+      "source_path": "generated_local_train_only",
+      "bytes": 63081,
+      "role": "channel_selection_figure"
+    },
+    {
+      "repo_path": "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_top_channels_example_maps_variance_vs_mi.png",
+      "source_path": "generated_local_train_only",
+      "bytes": 130374,
+      "role": "channel_selection_figure"
+    },
+    {
+      "repo_path": "docs/auditoria/figures_quantum_densenet_channels/manifest_visual_quantum.md",
+      "source_path": "generated_local_summary",
+      "bytes": 1865,
+      "role": "visual_manifest"
+    },
+    {
+      "repo_path": "docs/auditoria/34_resultados_quantum_densenet_topk4_grouped_split.md",
+      "source_path": "generated_local_summary",
+      "bytes": 9264,
+      "role": "audit_report"
+    }
+  ],
+  "notes": [
+    "channel_selection artifacts generated locally on 2026-06-13 from train-only quantum maps; no test labels used for channel MI."
+  ]
+}

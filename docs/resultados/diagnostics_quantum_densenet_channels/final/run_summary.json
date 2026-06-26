@@ -1,0 +1,95 @@
+{
+  "recovered_after_pytorch26_weights_only_error": true,
+  "best_epoch": 17,
+  "best_val_loss": 0.0496459665397803,
+  "best_rank": [
+    0.5833333333333334,
+    0.24764219818702876,
+    0.5665927314400557,
+    0.6147416413373861,
+    -0.0496459665397803
+  ],
+  "selection_mode": "val_f1_rank",
+  "selection_order": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "selected_channels": [
+    11,
+    5,
+    8,
+    2
+  ],
+  "input_channels": 4,
+  "eval_splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "n": 354,
+      "accuracy": 0.4209039548022599,
+      "precision": 0.3958333333333333,
+      "sensitivity": 0.9851851851851852,
+      "specificity": 0.0730593607305936,
+      "f1": 0.564755838641189,
+      "mcc": 0.12877700317007224,
+      "tn": 16,
+      "fp": 203,
+      "fn": 2,
+      "tp": 133,
+      "roc_auc": 0.7352612886859462,
+      "pr_auc": 0.5853981873961652,
+      "loss": 0.042549374823768936
+    },
+    {
+      "split": "val",
+      "n": 75,
+      "accuracy": 0.4666666666666667,
+      "precision": 0.4117647058823529,
+      "sensitivity": 1.0,
+      "specificity": 0.14893617021276595,
+      "f1": 0.5833333333333334,
+      "mcc": 0.24764219818702876,
+      "tn": 7,
+      "fp": 40,
+      "fn": 0,
+      "tp": 28,
+      "roc_auc": 0.6147416413373861,
+      "pr_auc": 0.5665927314400557,
+      "loss": 0.0496459665397803
+    },
+    {
+      "split": "test",
+      "n": 76,
+      "accuracy": 0.39473684210526316,
+      "precision": 0.38028169014084506,
+      "sensitivity": 0.9310344827586207,
+      "specificity": 0.06382978723404255,
+      "f1": 0.54,
+      "mcc": -0.01006319609456291,
+      "tn": 3,
+      "fp": 44,
+      "fn": 2,
+      "tp": 27,
+      "roc_auc": 0.57006603081438,
+      "pr_auc": 0.46195259104513114,
+      "loss": 0.05396285528937975
+    }
+  ],
+  "figure_paths": [
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/history_loss_metrics_lr.png",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/history_loss_metrics_lr.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/confusion_matrices_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/confusion_matrices_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/roc_pr_curves_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/roc_pr_curves_train_val_test.pdf",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/probability_histograms_train_val_test.png",
+    "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_152743_quantum_densenet_topk4_fixed_focal_valf1_final_topk4_fixed_channels_focal_valf1/figures/probability_histograms_train_val_test.pdf"
+  ],
+  "tensorboard_dir": "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/tensorboard/final_topk4_fixed_channels_focal_valf1",
+  "anti_leakage_notes": [
+    "Recovered from checkpoint selected by validation ranking; no retraining performed.",
+    "Test evaluated once after loading best validation checkpoint.",
+    "Channel statistics and selected channels come from train-only artifacts."
+  ]
+}

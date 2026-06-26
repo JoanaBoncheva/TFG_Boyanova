@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-05-31T15:49:52+02:00",
+  "sample_seed": 20260531,
+  "external_root": "/home/boyanova/joana/servidor/Datos/malignant_lesions_foraug",
+  "external_source": {
+    "url": "https://data.mendeley.com/datasets/mhjyrn35p4/2",
+    "doi": "10.17632/mhjyrn35p4.2",
+    "license": "CC BY 4.0",
+    "section": "original_data / malignant lesions",
+    "label_semantics": "malignant no equivale automaticamente a Estadio 2/advanced"
+  },
+  "classic_root": "/home/boyanova/joana/servidor/Dev/qcnn/parteclasica/classicdata_RGB",
+  "split_path": "data_splits/grouped_split_20260523_161200.csv",
+  "counts": {
+    "external": {
+      "n_images": 158,
+      "extensions": {
+        ".jpeg": 1,
+        ".jpg": 157
+      },
+      "color_modes": {
+        "RGB": 158
+      },
+      "read_errors": 0,
+      "width_unique": 136,
+      "height_unique": 144
+    },
+    "classic_grouped_split": {
+      "n_images": 505,
+      "extensions": {
+        ".jpg": 505
+      },
+      "color_modes": {
+        "RGB": 505
+      },
+      "read_errors": 0,
+      "width_unique": 218,
+      "height_unique": 189
+    },
+    "classic_by_label": {
+      "0": {
+        "n_images": 313,
+        "extensions": {
+          ".jpg": 313
+        },
+        "color_modes": {
+          "RGB": 313
+        },
+        "read_errors": 0,
+        "width_unique": 159,
+        "height_unique": 139
+      },
+      "1": {
+        "n_images": 192,
+        "extensions": {
+          ".jpg": 192
+        },
+        "color_modes": {
+          "RGB": 192
+        },
+        "read_errors": 0,
+        "width_unique": 129,
+        "height_unique": 120
+      }
+    },
+    "classic_by_split": {
+      "test": {
+        "n_images": 76,
+        "extensions": {
+          ".jpg": 76
+        },
+        "color_modes": {
+          "RGB": 76
+        },
+        "read_errors": 0,
+        "width_unique": 61,
+        "height_unique": 56
+      },
+      "train": {
+        "n_images": 354,
+        "extensions": {
+          ".jpg": 354
+        },
+        "color_modes": {
+          "RGB": 354
+        },
+        "read_errors": 0,
+        "width_unique": 177,
+        "height_unique": 159
+      },
+      "val": {
+        "n_images": 75,
+        "extensions": {
+          ".jpg": 75
+        },
+        "color_modes": {
+          "RGB": 75
+        },
+        "read_errors": 0,
+        "width_unique": 64,
+        "height_unique": 57
+      }
+    }
+  },
+  "median_comparison": {
+    "width_external_vs_classic": [
+      426.0,
+      480.0
+    ],
+    "height_external_vs_classic": [
+      415.0,
+      416.0
+    ],
+    "ratio_external_vs_classic": [
+      1.0113068220310277,
+      1.1517857142857142
+    ],
+    "bytes_external_vs_classic": [
+      59234.5,
+      38725.0
+    ],
+    "lab_l_external_vs_classic": [
+      50.933082580566406,
+      52.172752380371094
+    ],
+    "lab_a_external_vs_classic": [
+      20.20926284790039,
+      30.55859375
+    ],
+    "lab_b_external_vs_classic": [
+      11.717204570770264,
+      12.825304985046387
+    ],
+    "white_like_fraction_external_vs_classic": [
+      0.028527097962388795,
+      0.006640206323687031
+    ],
+    "dark_fraction_external_vs_classic": [
+      0.0026100428537964267,
+      0.0
+    ],
+    "red_dominant_fraction_external_vs_classic": [
+      0.7017758081829737,
+      0.9460275168593449
+    ]
+  },
+  "duplicates": {
+    "thresholds": {
+      "dhash": 8,
+      "phash": 8
+    },
+    "exact_internal_external_pairs": 0,
+    "exact_external_vs_classic_pairs": 0,
+    "perceptual_internal_external_pairs": 1,
+    "perceptual_external_vs_classic_pairs": 0,
+    "minimum_internal_distances": {
+      "dhash": 11,
+      "phash": 8,
+      "combined": 20
+    },
+    "minimum_cross_distances": {
+      "dhash": 11,
+      "phash": 14,
+      "combined": 32
+    }
+  },
+  "figures": [
+    "docs/auditoria/figures_external_dataset_audit/resolution_scatter_external_vs_classic.png",
+    "docs/auditoria/figures_external_dataset_audit/resolution_scatter_external_vs_classic.pdf",
+    "docs/auditoria/figures_external_dataset_audit/domain_basic_boxplots_external_vs_classic.png",
+    "docs/auditoria/figures_external_dataset_audit/domain_basic_boxplots_external_vs_classic.pdf",
+    "docs/auditoria/figures_external_dataset_audit/color_domain_histograms_external_vs_classic.png",
+    "docs/auditoria/figures_external_dataset_audit/color_domain_histograms_external_vs_classic.pdf",
+    "docs/auditoria/figures_external_dataset_audit/class_balance_external_context_no_mix.png",
+    "docs/auditoria/figures_external_dataset_audit/class_balance_external_context_no_mix.pdf",
+    "docs/auditoria/figures_external_dataset_audit/external_seeded_sample_contact_sheet.png",
+    "docs/auditoria/figures_external_dataset_audit/classic_grouped_split_seeded_sample_contact_sheet.png",
+    "docs/auditoria/figures_external_dataset_audit/classic_label1_seeded_sample_contact_sheet.png",
+    "docs/auditoria/figures_external_dataset_audit/classic_label0_seeded_sample_contact_sheet.png",
+    "docs/auditoria/figures_external_dataset_audit/external_vs_classic_label1_contact_sheet.png"
+  ],
+  "validation": {
+    "png_checked": [
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/class_balance_external_context_no_mix.png",
+        "width": 1807,
+        "height": 1228,
+        "nonwhite_fraction": 0.2904196312206061
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/classic_grouped_split_seeded_sample_contact_sheet.png",
+        "width": 1140,
+        "height": 1266,
+        "nonwhite_fraction": 0.592740639117541
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/classic_label0_seeded_sample_contact_sheet.png",
+        "width": 1140,
+        "height": 858,
+        "nonwhite_fraction": 0.5736177565124934
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/classic_label1_seeded_sample_contact_sheet.png",
+        "width": 1140,
+        "height": 858,
+        "nonwhite_fraction": 0.627335091808776
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/color_domain_histograms_external_vs_classic.png",
+        "width": 2766,
+        "height": 1992,
+        "nonwhite_fraction": 0.15213692804478943
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/domain_basic_boxplots_external_vs_classic.png",
+        "width": 2455,
+        "height": 1188,
+        "nonwhite_fraction": 0.0707111851714703
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/external_seeded_sample_contact_sheet.png",
+        "width": 1140,
+        "height": 1266,
+        "nonwhite_fraction": 0.6281359995565533
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/external_vs_classic_label1_contact_sheet.png",
+        "width": 1140,
+        "height": 1266,
+        "nonwhite_fraction": 0.6213824450541836
+      },
+      {
+        "path": "docs/auditoria/figures_external_dataset_audit/resolution_scatter_external_vs_classic.png",
+        "width": 1855,
+        "height": 1434,
+        "nonwhite_fraction": 0.08557256012059833
+      }
+    ],
+    "n_png": 9
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "device": "cpu",
+  "runs": [
+    "densenet0",
+    "clahe_densenet0"
+  ],
+  "manifest": "data_splits/grouped_split_20260523_161200.csv",
+  "n_images": 505,
+  "figures_written": 32,
+  "external_dataset": {
+    "external_dir": "data_aug/malignant_lesions_foraug",
+    "available": false,
+    "message": "Directory data_aug/malignant_lesions_foraug is not available in this workspace.",
+    "recommendation": "Do not mix external data. Keep as pending audit until files, provenance and ROI policy are present."
+  },
+  "notes": [
+    "No split was recreated.",
+    "No training or Optuna was executed.",
+    "PCA for SVM was fitted on train embeddings only.",
+    "Grad-CAM randomization sanity seed: 42.",
+    "UMAP was not executed because umap-learn is not installed in gandalf."
+  ]
+}

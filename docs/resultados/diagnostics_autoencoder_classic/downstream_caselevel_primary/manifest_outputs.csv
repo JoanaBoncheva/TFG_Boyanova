@@ -1,0 +1,9 @@
+artifact,description,selection_role
+analysis_config.json,frozen downstream configuration,audit
+input_validation_summary.json,input availability and anti-leakage counts,audit
+downstream_metric_table.csv,DenseNet-only and AE-augmented downstream metrics,validation_only_or_final_test_once
+selected_downstream_models.csv,logistic models selected by validation ranking,validation_only
+combined_features_AE_base_offline_classic_aug.csv,joined AE/DenseNet features for AE_base offline_classic_aug,audit
+combined_features_AE_base_offline_minority_balance_aug.csv,joined AE/DenseNet features for AE_base offline_minority_balance_aug,audit
+combined_features_AE_external_unsup_offline_classic_aug.csv,joined AE/DenseNet features for AE_external_unsup offline_classic_aug,audit
+combined_features_AE_external_unsup_offline_minority_balance_aug.csv,joined AE/DenseNet features for AE_external_unsup offline_minority_balance_aug,audit

@@ -1,0 +1,22 @@
+{
+  "args": {
+    "ae_run": [
+      "base:/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss",
+      "class0:/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220107_qae_class0_full12_class0_full12_val_loss",
+      "class1:/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_220315_qae_class1_full12_class1_full12_val_loss"
+    ],
+    "densenet_predictions": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/results/20260614_214337_quantum_densenet_mitop4_fixed_focal_valf1_final_mitop4_fixed_channels_focal_valf1/predictions_all_splits.csv",
+    "output_root": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/downstream",
+    "tag": "qae_base_class01_with_mitop4_logits",
+    "max_embedding_components": 32,
+    "threshold_grid": "0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90",
+    "seed": 42,
+    "allow_test": true,
+    "n_bootstrap": 1000,
+    "dry_run": false
+  },
+  "anti_leakage": {
+    "test_usage": "test evaluated only if --allow-test after validation-selected downstream model and threshold",
+    "selection": "train fit, validation model/threshold selection"
+  }
+}

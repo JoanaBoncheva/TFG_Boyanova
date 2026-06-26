@@ -1,0 +1,11 @@
+{
+  "runs": [
+    {
+      "key": "quantum_densenet_mitop4_mcc_alpha03_06",
+      "path": "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/results/20260615_170007_quantum_densenet_mitop4_mcc_alpha03_06_final_mitop4_mcc_alpha03_06"
+    }
+  ],
+  "allow_test_analysis": true,
+  "gradcam_split": "val",
+  "posthoc_only": true
+}

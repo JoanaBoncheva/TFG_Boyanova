@@ -1,0 +1,76 @@
+ae_row_id,ae_source,ae_split_role,principal_label,group_id,ref,filename,image_path
+principal_val_0000,principal_roi,val,0,19664,19664_300481_17-11-2020_DSC_0232,19664_300481_17-11-2020_DSC_0232.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/19664_300481_17-11-2020_DSC_0232.jpg
+principal_val_0001,principal_roi,val,0,26719,26719_110515_300481 (3),26719_110515_300481 (3).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/26719_110515_300481 (3).jpg
+principal_val_0002,principal_roi,val,0,26719,26719-040515-300481 (3),26719-040515-300481 (3).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/26719-040515-300481 (3).jpg
+principal_val_0003,principal_roi,val,1,59209,59209-090608-300481-01,59209-090608-300481-01.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/59209-090608-300481-01.jpg
+principal_val_0004,principal_roi,val,1,59209,59209-090608-300481-02,59209-090608-300481-02.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/59209-090608-300481-02.jpg
+principal_val_0005,principal_roi,val,0,81679,81679-080102-06-00300426,81679-080102-06-00300426.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/81679-080102-06-00300426.jpg
+principal_val_0006,principal_roi,val,1,81679,81679-300402-01-00300481,81679-300402-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/81679-300402-01-00300481.jpg
+principal_val_0007,principal_roi,val,0,133945,133945_010715_300481 (3),133945_010715_300481 (3).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/133945_010715_300481 (3).jpg
+principal_val_0008,principal_roi,val,0,133945,133945_300481_17-5-2022_P1011960,133945_300481_17-5-2022_P1011960.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/133945_300481_17-5-2022_P1011960.jpg
+principal_val_0009,principal_roi,val,0,133945,133945_300481_29-1-2024_DSC_0090,133945_300481_29-1-2024_DSC_0090.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/133945_300481_29-1-2024_DSC_0090.jpg
+principal_val_0010,principal_roi,val,0,133945,133945-10122013-300481 (7),133945-10122013-300481 (7).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/133945-10122013-300481 (7).jpg
+principal_val_0011,principal_roi,val,1,135694,135694_300481_28-10-2020_IMG_0447,135694_300481_28-10-2020_IMG_0447.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/135694_300481_28-10-2020_IMG_0447.jpg
+principal_val_0012,principal_roi,val,0,160662,160662-160610-300481-01,160662-160610-300481-01.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/160662-160610-300481-01.jpg
+principal_val_0013,principal_roi,val,0,169687,169687-220715-300481,169687-220715-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/169687-220715-300481.jpg
+principal_val_0014,principal_roi,val,1,173035,173035-270109-300481-03,173035-270109-300481-03.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/173035-270109-300481-03.jpg
+principal_val_0015,principal_roi,val,1,195042,195042-110504-02-00300481,195042-110504-02-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/195042-110504-02-00300481.jpg
+principal_val_0016,principal_roi,val,0,197951,197951_300481_16-1-2024_DSC_0061,197951_300481_16-1-2024_DSC_0061.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/197951_300481_16-1-2024_DSC_0061.jpg
+principal_val_0017,principal_roi,val,1,202932,202932-220507-02-300481,202932-220507-02-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/202932-220507-02-300481.jpg
+principal_val_0018,principal_roi,val,1,225103,225103_150515_300481 (1),225103_150515_300481 (1).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/225103_150515_300481 (1).jpg
+principal_val_0019,principal_roi,val,1,225103,225103-240707-01-300481,225103-240707-01-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/225103-240707-01-300481.jpg
+principal_val_0020,principal_roi,val,0,310882,310882_300481_12-1-2024_DSC_0050,310882_300481_12-1-2024_DSC_0050.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/310882_300481_12-1-2024_DSC_0050.jpg
+principal_val_0021,principal_roi,val,0,357753,357753-200104-01-00300481,357753-200104-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/357753-200104-01-00300481.jpg
+principal_val_0022,principal_roi,val,0,424155,424155_300481_1-3-2022_P1011472,424155_300481_1-3-2022_P1011472.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/424155_300481_1-3-2022_P1011472.jpg
+principal_val_0023,principal_roi,val,1,424155,424155_300481_23-2-2022_DSC_0073,424155_300481_23-2-2022_DSC_0073.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/424155_300481_23-2-2022_DSC_0073.jpg
+principal_val_0024,principal_roi,val,1,424155,424155_300481_26-6-2020_DSC_0257,424155_300481_26-6-2020_DSC_0257.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/424155_300481_26-6-2020_DSC_0257.jpg
+principal_val_0025,principal_roi,val,1,424155,424155_300481_30-6-2020_IMG_0026,424155_300481_30-6-2020_IMG_0026.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/424155_300481_30-6-2020_IMG_0026.jpg
+principal_val_0026,principal_roi,val,0,427658,427658-81014-300426 (2),427658-81014-300426 (2).jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/427658-81014-300426 (2).jpg
+principal_val_0027,principal_roi,val,0,445051,445051-041103-02-00300481,445051-041103-02-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/445051-041103-02-00300481.jpg
+principal_val_0028,principal_roi,val,0,492807,492807_300481_8-6-2020_DSC_0165,492807_300481_8-6-2020_DSC_0165.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/492807_300481_8-6-2020_DSC_0165.jpg
+principal_val_0029,principal_roi,val,1,506606,506606-211002-01-00300481,506606-211002-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/506606-211002-01-00300481.jpg
+principal_val_0030,principal_roi,val,0,507603,507603_300481_7-9-2022_DSC_0312,507603_300481_7-9-2022_DSC_0312.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/507603_300481_7-9-2022_DSC_0312.jpg
+principal_val_0031,principal_roi,val,0,507603,507603_300481_7-9-2022_DSC_0313,507603_300481_7-9-2022_DSC_0313.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/507603_300481_7-9-2022_DSC_0313.jpg
+principal_val_0032,principal_roi,val,0,507603,507603_300481_21-9-2022_DSC_0190,507603_300481_21-9-2022_DSC_0190.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/507603_300481_21-9-2022_DSC_0190.jpg
+principal_val_0033,principal_roi,val,1,532185,532185-300903-01-00300481,532185-300903-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/532185-300903-01-00300481.jpg
+principal_val_0034,principal_roi,val,1,605690,605690_300481_30-10-2018_P1015014,605690_300481_30-10-2018_P1015014.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/605690_300481_30-10-2018_P1015014.jpg
+principal_val_0035,principal_roi,val,1,605690,605690_300481_30-10-2018_P1015023,605690_300481_30-10-2018_P1015023.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/605690_300481_30-10-2018_P1015023.jpg
+principal_val_0036,principal_roi,val,1,605690,605690_300481_300427_15-12-2021_DSC_0026,605690_300481_300427_15-12-2021_DSC_0026.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/605690_300481_300427_15-12-2021_DSC_0026.jpg
+principal_val_0037,principal_roi,val,1,605690,605690_300481_300427_15-12-2021_DSC_0028,605690_300481_300427_15-12-2021_DSC_0028.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/605690_300481_300427_15-12-2021_DSC_0028.jpg
+principal_val_0038,principal_roi,val,1,621139,621139-170701-01-00300481,621139-170701-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/621139-170701-01-00300481.jpg
+principal_val_0039,principal_roi,val,0,642690,642690-080404-02-00300481,642690-080404-02-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/642690-080404-02-00300481.jpg
+principal_val_0040,principal_roi,val,0,678894,678894-251103-02-00300481,678894-251103-02-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/678894-251103-02-00300481.jpg
+principal_val_0041,principal_roi,val,0,711695,711695-180204-02-00300481,711695-180204-02-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/711695-180204-02-00300481.jpg
+principal_val_0042,principal_roi,val,0,715958,715958-120504-01-00300481,715958-120504-01-00300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/715958-120504-01-00300481.jpg
+principal_val_0043,principal_roi,val,0,723045,723045-100206-01-300481,723045-100206-01-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/723045-100206-01-300481.jpg
+principal_val_0044,principal_roi,val,1,735263,735263-211204-02-300481,735263-211204-02-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/735263-211204-02-300481.jpg
+principal_val_0045,principal_roi,val,1,743673,743673-090205-01-300481,743673-090205-01-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/743673-090205-01-300481.jpg
+principal_val_0046,principal_roi,val,0,750052,750052-030505-01-300481,750052-030505-01-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/750052-030505-01-300481.jpg
+principal_val_0047,principal_roi,val,0,769035,769035-291105-01-300481,769035-291105-01-300481.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/769035-291105-01-300481.jpg
+principal_val_0048,principal_roi,val,0,779138,779138-300410-300481-01,779138-300410-300481-01.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/779138-300410-300481-01.jpg
+principal_val_0049,principal_roi,val,0,788502,788502_300481_14-12-2020_DSC_0173,788502_300481_14-12-2020_DSC_0173.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/788502_300481_14-12-2020_DSC_0173.jpg
+principal_val_0050,principal_roi,val,0,795928,795928-160608-300481-19,795928-160608-300481-19.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/795928-160608-300481-19.jpg
+principal_val_0051,principal_roi,val,0,797348,797348_300481_26-6-2020_DSC_0247,797348_300481_26-6-2020_DSC_0247.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/797348_300481_26-6-2020_DSC_0247.jpg
+principal_val_0052,principal_roi,val,0,797348,797348_300481_26-6-2020_DSC_0248,797348_300481_26-6-2020_DSC_0248.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/797348_300481_26-6-2020_DSC_0248.jpg
+principal_val_0053,principal_roi,val,0,887401,887401_300481_15-1-2019_P1015872,887401_300481_15-1-2019_P1015872.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/887401_300481_15-1-2019_P1015872.jpg
+principal_val_0054,principal_roi,val,0,942918,942918_300481_8-10-2018_DSC_0183,942918_300481_8-10-2018_DSC_0183.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/942918_300481_8-10-2018_DSC_0183.jpg
+principal_val_0055,principal_roi,val,0,942918,942918_300481_13-10-2020_DSC_0170,942918_300481_13-10-2020_DSC_0170.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/942918_300481_13-10-2020_DSC_0170.jpg
+principal_val_0056,principal_roi,val,0,985373,985373_300481_2-6-2020_IMG_9725,985373_300481_2-6-2020_IMG_9725.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/985373_300481_2-6-2020_IMG_9725.jpg
+principal_val_0057,principal_roi,val,0,1079087,1079087_300481_14-8-2018_P1014409,1079087_300481_14-8-2018_P1014409.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1079087_300481_14-8-2018_P1014409.jpg
+principal_val_0058,principal_roi,val,0,1079119,1079119_300481_20-4-2021_DSC_0125,1079119_300481_20-4-2021_DSC_0125.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1079119_300481_20-4-2021_DSC_0125.jpg
+principal_val_0059,principal_roi,val,0,1133439,1133439_300481_9-12-2020_DSC_0157,1133439_300481_9-12-2020_DSC_0157.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1133439_300481_9-12-2020_DSC_0157.jpg
+principal_val_0060,principal_roi,val,0,1240571,1240571_300481_2-6-2020_DSC_0080,1240571_300481_2-6-2020_DSC_0080.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1240571_300481_2-6-2020_DSC_0080.jpg
+principal_val_0061,principal_roi,val,1,1240571,1240571_300481_11-9-2018_P1014210,1240571_300481_11-9-2018_P1014210.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1240571_300481_11-9-2018_P1014210.jpg
+principal_val_0062,principal_roi,val,1,1240571,1240571_300481_19-10-2020_DSC_0234,1240571_300481_19-10-2020_DSC_0234.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1240571_300481_19-10-2020_DSC_0234.jpg
+principal_val_0063,principal_roi,val,1,1240571,1240571_300481_19-10-2020_DSC_0235,1240571_300481_19-10-2020_DSC_0235.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1240571_300481_19-10-2020_DSC_0235.jpg
+principal_val_0064,principal_roi,val,1,1269514,1269514_300481_1-10-2018_DSC_0124,1269514_300481_1-10-2018_DSC_0124.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1269514_300481_1-10-2018_DSC_0124.jpg
+principal_val_0065,principal_roi,val,0,1274526,1274526_300481_27-11-2018_P1015378,1274526_300481_27-11-2018_P1015378.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1274526_300481_27-11-2018_P1015378.jpg
+principal_val_0066,principal_roi,val,0,1274526,1274526_300481_27-11-2018_P1015379,1274526_300481_27-11-2018_P1015379.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1274526_300481_27-11-2018_P1015379.jpg
+principal_val_0067,principal_roi,val,0,1392318,1392318_300481_8-11-2021_DSC_1007,1392318_300481_8-11-2021_DSC_1007.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/1392318_300481_8-11-2021_DSC_1007.jpg
+principal_val_0068,principal_roi,val,0,18864,18864-z2021-29032021-300481-1.JPG,18864-z2021-29032021-300481-1.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/18864-z2021-29032021-300481-1.jpg
+principal_val_0069,principal_roi,val,0,18864,18864-z2021-30032021-300481-1.JPG,18864-z2021-30032021-300481-1.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/18864-z2021-30032021-300481-1.jpg
+principal_val_0070,principal_roi,val,1,19031,19031-z2021-25082021-300481-1.JPG,19031-z2021-25082021-300481-1.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/19031-z2021-25082021-300481-1.jpg
+principal_val_0071,principal_roi,val,1,19031,19031-z2021-25082021-300481-5.JPG,19031-z2021-25082021-300481-5.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/19031-z2021-25082021-300481-5.jpg
+principal_val_0072,principal_roi,val,1,19031,19031-z2021-25082021-300481-6.JPG,19031-z2021-25082021-300481-6.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/19031-z2021-25082021-300481-6.jpg
+principal_val_0073,principal_roi,val,0,20150,20150-z2023-300481-27092023-1.JPG,20150-z2023-300481-27092023-1.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/20150-z2023-300481-27092023-1.jpg
+principal_val_0074,principal_roi,val,0,20150,20150-z2023-300481-27092023-2.JPG,20150-z2023-300481-27092023-2.jpg,/content/qcnn_colab_package/parteclasica/classicdata_RGB/20150-z2023-300481-27092023-2.jpg

@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-06-02T11:51:17+02:00",
+  "manifest": "/home/boyanova/joana/servidor/Dev/qcnn/docs/auditoria/diagnostics_external_segmentation/external_segmentation_manifest.csv",
+  "output_dir": "docs/auditoria/diagnostics_external_segmentation/train_smoke_colab_ready",
+  "epochs": 40,
+  "batch_size": 2,
+  "image_size": 64,
+  "source_dataset": "principal_segmentation_resultados",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "num_workers": 0,
+  "seed": 20260602,
+  "mask_threshold": 10,
+  "device": "auto",
+  "amp": false,
+  "augment_hflip": false,
+  "dry_run": false,
+  "smoke": true,
+  "max_smoke_batches": 1,
+  "limit_train": 0,
+  "limit_val": 0,
+  "eval_test_final": false,
+  "counts": {
+    "selected_total": 505,
+    "train": 354,
+    "val": 75,
+    "test_reserved_not_used": 76,
+    "labels_train": {
+      "0": 219,
+      "1": 135
+    },
+    "labels_val": {
+      "0": 47,
+      "1": 28
+    }
+  },
+  "official_split_required_for_principal": "data_splits/grouped_split_20260523_161200.csv",
+  "anti_leakage": "Train/val are read from manifest split labels. Test rows are counted and only evaluated after the best validation checkpoint if --eval-test-final is explicitly set. DenseNet augmentation results are not used."
+}

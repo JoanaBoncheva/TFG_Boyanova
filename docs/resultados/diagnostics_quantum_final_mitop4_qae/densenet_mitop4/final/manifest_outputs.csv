@@ -1,0 +1,24 @@
+artifact,description,selection_role
+config.json,run configuration and anti-leakage contract,fixed_before_training
+channel_stats_train.csv,train-only channel means/std/variance/min/max,train_only
+selected_channels.json,selected quantum channels,train_only
+checkpoint_best_val.pt,checkpoint selected by validation-only ranking,validation_only
+model_state.pt,raw model state_dict from best validation checkpoint,validation_only
+history.csv,train/val curves,train_val
+metrics_train_val_test.csv,metrics; test only if enabled,final_test_once_if_enabled
+predictions_all_splits.csv,predictions from best validation checkpoint,final_test_once_if_enabled
+tensorboard/,"TensorBoard scalars/histograms for weights, gradients, logits, probabilities and denseblock4 activations",train_val_posthoc
+predictions_train.csv,train predictions,validation_report
+confusion_matrix_train.csv,train confusion matrix,validation_report
+predictions_val.csv,val predictions,validation_report
+confusion_matrix_val.csv,val confusion matrix,validation_report
+predictions_test.csv,test predictions,final_test_once
+confusion_matrix_test.csv,test confusion matrix,final_test_once
+figures/history_loss_metrics_lr.png,diagnostic figure,posthoc_report
+figures/history_loss_metrics_lr.pdf,diagnostic figure,posthoc_report
+figures/confusion_matrices_train_val_test.png,diagnostic figure,posthoc_report
+figures/confusion_matrices_train_val_test.pdf,diagnostic figure,posthoc_report
+figures/roc_pr_curves_train_val_test.png,diagnostic figure,posthoc_report
+figures/roc_pr_curves_train_val_test.pdf,diagnostic figure,posthoc_report
+figures/probability_histograms_train_val_test.png,diagnostic figure,posthoc_report
+figures/probability_histograms_train_val_test.pdf,diagnostic figure,posthoc_report

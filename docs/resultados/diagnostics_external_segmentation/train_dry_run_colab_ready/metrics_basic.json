@@ -1,0 +1,15 @@
+{
+  "mode": "dry_run",
+  "selected_total": 505,
+  "train": 354,
+  "val": 75,
+  "test_reserved_not_used": 76,
+  "labels_train": {
+    "0": 219,
+    "1": 135
+  },
+  "labels_val": {
+    "0": 47,
+    "1": 28
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "protocol": "posthoc_exploratory_train_only_mutual_information",
+  "quantum_root": "cuantica/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604",
+  "channel_stats": "docs/auditoria/diagnostics_quantum_densenet_channels/final/channel_stats_train.csv",
+  "n_train_images": 354,
+  "feature_map_shape": [
+    64,
+    64,
+    12
+  ],
+  "current_variance_selected_channels": [
+    11,
+    5,
+    8,
+    2
+  ],
+  "top4_by_variance_train": [
+    11,
+    5,
+    8,
+    2
+  ],
+  "top4_by_mi_primary_channel_mean": [
+    2,
+    5,
+    10,
+    11
+  ],
+  "top4_by_mi_mean_across_summaries": [
+    9,
+    3,
+    6,
+    0
+  ],
+  "overlap_current_vs_mi_primary": [
+    2,
+    5,
+    11
+  ],
+  "overlap_current_vs_mi_mean_across_summaries": [],
+  "current_channel_semantics": {
+    "11": {
+      "patch_position": "bottom_left",
+      "rgb_component": "B"
+    },
+    "5": {
+      "patch_position": "bottom_right",
+      "rgb_component": "B"
+    },
+    "8": {
+      "patch_position": "top_right",
+      "rgb_component": "B"
+    },
+    "2": {
+      "patch_position": "top_left",
+      "rgb_component": "B"
+    }
+  },
+  "figures": [
+    "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_selection_variance_vs_mi_bars.png",
+    "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_mutual_information_heatmap.png",
+    "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_channel_rank_scatter_variance_vs_mi.png",
+    "docs/auditoria/figures_quantum_densenet_channels/channel_selection/quantum_top_channels_example_maps_variance_vs_mi.png"
+  ],
+  "selection_role": "diagnostic_only_not_used_for_training_or_model_selection"
+}

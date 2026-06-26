@@ -1,0 +1,3 @@
+RUN_ID=20260614_211727_quantum_final_mitop4_qae
+QAE_BASE=/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss
+FINISHED_AT=2026-06-14T22:00:43+00:00

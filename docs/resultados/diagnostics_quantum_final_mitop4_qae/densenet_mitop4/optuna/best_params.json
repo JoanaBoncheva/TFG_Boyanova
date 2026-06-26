@@ -1,0 +1,59 @@
+{
+  "params": {
+    "dropout_rate": 0.6043496750624069,
+    "learning_rate": 0.000995055107301809,
+    "weight_decay": 0.0009965066744753606,
+    "batch_size": 32,
+    "focal_alpha": 0.9,
+    "focal_gamma": 1.5,
+    "loss": "focal",
+    "channel_mode": "list",
+    "top_k": null,
+    "channels": "2,5,10,11",
+    "normalization": "train_standardize",
+    "weights": "imagenet",
+    "unfreeze_blocks": 0,
+    "train_conv0": true,
+    "reinit_conv0": true
+  },
+  "trial_number": 16,
+  "selection_order": [
+    "val_f1",
+    "val_mcc",
+    "val_pr_auc"
+  ],
+  "selection_criterion": "mean_val_f1_across_groupkfold_then_val_mcc_then_val_pr_auc",
+  "score_definition": "mean_val_f1_across_groupkfold_folds",
+  "val_f1": 0.5636854224894092,
+  "val_mcc": 0.10573911652633218,
+  "val_pr_auc": 0.4576896394917041,
+  "val_roc_auc": 0.556996650924967,
+  "val_loss": 0.0774958742161592,
+  "best_epoch_median": 5,
+  "fold_best_epochs": [
+    5,
+    1,
+    27
+  ],
+  "fold_selected_channels": [
+    [
+      2,
+      5,
+      10,
+      11
+    ],
+    [
+      2,
+      5,
+      10,
+      11
+    ],
+    [
+      2,
+      5,
+      10,
+      11
+    ]
+  ],
+  "test_not_loaded": true
+}

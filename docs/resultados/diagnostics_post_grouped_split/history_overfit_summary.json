@@ -1,0 +1,124 @@
+[
+  {
+    "model_key": "densenet0",
+    "model_label": "DenseNet0",
+    "run_dir": "results_grouped_split/20260524_135032_densenet0_full_cpu",
+    "epochs": 300,
+    "selected_best_epoch": {
+      "epoch": 202,
+      "train_loss": 0.0235092075552138,
+      "val_loss": 0.0293926908075809,
+      "loss_gap_val_minus_train": 0.005883483252367101,
+      "val_f1": 0.6792452830188679,
+      "val_mcc": 0.5067927641305429,
+      "val_sensitivity": 0.6428571428571429,
+      "val_specificity": 0.851063829787234
+    },
+    "best_val_loss_epoch": {
+      "epoch": 58,
+      "train_loss": 0.0212877740462621,
+      "val_loss": 0.0238097977886597,
+      "loss_gap_val_minus_train": 0.0025220237423976,
+      "val_f1": 0.6666666666666666,
+      "val_mcc": 0.4260067511387627,
+      "val_sensitivity": 0.8214285714285714,
+      "val_specificity": 0.6170212765957447
+    },
+    "last_epoch": {
+      "epoch": 300,
+      "train_loss": 0.0257587368668472,
+      "val_loss": 0.0276620703935623,
+      "loss_gap_val_minus_train": 0.0019033335267151022,
+      "val_f1": 0.5970149253731343,
+      "val_mcc": 0.3001571302838903,
+      "val_sensitivity": 0.7142857142857143,
+      "val_specificity": 0.5957446808510638
+    },
+    "last30_mean": {
+      "train_loss": 0.02448113424963928,
+      "val_loss": 0.03140945317678977,
+      "loss_gap_val_minus_train": 0.006928318927150481,
+      "val_f1": 0.5555662348775298,
+      "val_mcc": 0.23873114843957663,
+      "val_sensitivity": 0.6654761904761906,
+      "val_specificity": 0.5730496453900709
+    },
+    "last30_std": {
+      "train_loss": 0.003147542473267133,
+      "val_loss": 0.004207406359208705,
+      "val_f1": 0.055053437766244946,
+      "val_mcc": 0.07690483589244665,
+      "val_sensitivity": 0.12892917600878342,
+      "val_specificity": 0.14842194239483705
+    },
+    "last30_minmax": {
+      "val_f1_min": 0.3255813953488372,
+      "val_f1_max": 0.6440677966101694,
+      "val_mcc_min": 0.0964806231234949,
+      "val_mcc_max": 0.415738328270308,
+      "val_loss_min": 0.0254542160034179,
+      "val_loss_max": 0.0455377336343129
+    }
+  },
+  {
+    "model_key": "clahe_densenet0",
+    "model_label": "CLAHE DenseNet0",
+    "run_dir": "results_grouped_split/20260524_140041_clahe_densenet0_full_cpu",
+    "epochs": 300,
+    "selected_best_epoch": {
+      "epoch": 76,
+      "train_loss": 0.0232436333672475,
+      "val_loss": 0.0258908586204052,
+      "loss_gap_val_minus_train": 0.0026472252531576992,
+      "val_f1": 0.7164179104477612,
+      "val_mcc": 0.5208609025514568,
+      "val_sensitivity": 0.8571428571428571,
+      "val_specificity": 0.6808510638297872
+    },
+    "best_val_loss_epoch": {
+      "epoch": 80,
+      "train_loss": 0.0254092934399338,
+      "val_loss": 0.0251654730737209,
+      "loss_gap_val_minus_train": -0.00024382036621289904,
+      "val_f1": 0.676056338028169,
+      "val_mcc": 0.4429034856052957,
+      "val_sensitivity": 0.8571428571428571,
+      "val_specificity": 0.5957446808510638
+    },
+    "last_epoch": {
+      "epoch": 300,
+      "train_loss": 0.0268667152540831,
+      "val_loss": 0.027669639835755,
+      "loss_gap_val_minus_train": 0.0008029245816718981,
+      "val_f1": 0.6027397260273972,
+      "val_mcc": 0.2925969387941234,
+      "val_sensitivity": 0.7857142857142857,
+      "val_specificity": 0.5106382978723404
+    },
+    "last30_mean": {
+      "train_loss": 0.025196478456581437,
+      "val_loss": 0.0309526645723316,
+      "loss_gap_val_minus_train": 0.005756186115750156,
+      "val_f1": 0.5564276349910017,
+      "val_mcc": 0.25137503163459163,
+      "val_sensitivity": 0.6464285714285712,
+      "val_specificity": 0.6042553191489363
+    },
+    "last30_std": {
+      "train_loss": 0.002960760600028332,
+      "val_loss": 0.0024412721819332484,
+      "val_f1": 0.040022214548703146,
+      "val_mcc": 0.06328567260467206,
+      "val_sensitivity": 0.1327847985316408,
+      "val_specificity": 0.15397749497999333
+    },
+    "last30_minmax": {
+      "val_f1_min": 0.4912280701754385,
+      "val_f1_max": 0.6285714285714286,
+      "val_mcc_min": 0.0881092247966194,
+      "val_mcc_max": 0.3509690190865622,
+      "val_loss_min": 0.0264747162163257,
+      "val_loss_max": 0.036615645935138
+    }
+  }
+]

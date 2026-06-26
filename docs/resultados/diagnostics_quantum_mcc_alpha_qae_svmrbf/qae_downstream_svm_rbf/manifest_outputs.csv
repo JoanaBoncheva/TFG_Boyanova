@@ -1,0 +1,14 @@
+artifact,description,selection_role
+analysis_config.json,downstream config and guardrails,audit
+validation_grid.csv,all validation-selected downstream candidates,validation_only
+selected_model.json,selected model and threshold,validation_only
+metrics_train_val_test.csv,downstream metrics,final_report
+predictions_all_splits.csv,downstream predictions,final_report
+qae_downstream_feature_table.csv,joined QAE features,audit
+feature_columns.csv,feature column names,audit
+figures/qae_downstream_validation_best_by_model.png,downstream figure,posthoc_report
+figures/qae_downstream_selected_validation_threshold_sweep.png,downstream figure,posthoc_report
+figures/qae_downstream_features_pca2.png,downstream figure,posthoc_report
+figures/qae_downstream_selected_roc_pr.png,downstream figure,posthoc_report
+figures/qae_downstream_probability_histograms.png,downstream figure,posthoc_report
+bootstrap_metric_ci.csv,test bootstrap CI for selected downstream model,posthoc_report

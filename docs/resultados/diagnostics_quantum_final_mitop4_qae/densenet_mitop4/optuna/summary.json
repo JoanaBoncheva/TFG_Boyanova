@@ -1,0 +1,27 @@
+{
+  "script": "optuna_grouped_quantum_densenet_channels.py",
+  "quantum_manifest": "/content/qcnn_quantum_final_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604/quantum_manifest.csv",
+  "cv_pool_splits": [
+    "train",
+    "val"
+  ],
+  "cv_pool_n": 429,
+  "cv_pool_groups": 279,
+  "official_test_excluded": true,
+  "test_not_loaded": true,
+  "cv_protocol": "GroupKFold over official train+val pool by group_id; official test excluded",
+  "cv_folds": 3,
+  "selection_order": [
+    "val_f1",
+    "val_mcc",
+    "val_pr_auc"
+  ],
+  "selection_criterion": "val_f1_primary_then_val_mcc_then_val_pr_auc",
+  "channel_mode": "list",
+  "top_k": 4,
+  "input_contract": "DenseNet121 conv0 replaced to selected quantum channel count; conv0 reinitialized and trainable by default",
+  "loss_space": "focal",
+  "trials": 20,
+  "epochs": 50,
+  "best_trial_number": 16
+}

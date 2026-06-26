@@ -1,0 +1,7 @@
+artifact,description,selection_role
+best_params.json,best parameters selected by mean val_f1 then val_mcc then val_pr_auc,validation_cv_only
+trials.csv,Optuna trials dataframe,validation_cv_only
+val_metrics_best.json,mean validation metrics for best trial across GroupKFold folds,validation_cv_only
+fold_metrics_best_trial.csv,per-fold validation metrics for best trial,validation_cv_only
+cv_pool_train_val_manifest_used.csv,official train+val pool used for GroupKFold CV,traceability
+summary.json,guardrails and protocol summary,audit

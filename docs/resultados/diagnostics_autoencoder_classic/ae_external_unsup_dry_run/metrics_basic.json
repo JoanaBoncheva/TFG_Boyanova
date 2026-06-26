@@ -1,0 +1,30 @@
+{
+  "mode": "dry_run",
+  "counts": {
+    "strategy": "ae_external_unsup",
+    "official_manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+    "train_rows_effective": 444,
+    "train_principal_rows": 354,
+    "train_external_rows": 90,
+    "val_rows": 75,
+    "test_reserved_not_used": 76,
+    "train_class_filter": "all",
+    "principal_train_label_counts": {
+      "0": 219,
+      "1": 135
+    },
+    "principal_val_label_counts": {
+      "0": 47,
+      "1": 28
+    },
+    "principal_test_label_counts": {
+      "1": 29,
+      "0": 47
+    },
+    "external_csv_exists": true,
+    "external_candidates": 90,
+    "external_usable": 90,
+    "external_unresolved_or_missing_images": 0,
+    "external_crop_mode": "bbox_from_csv"
+  }
+}

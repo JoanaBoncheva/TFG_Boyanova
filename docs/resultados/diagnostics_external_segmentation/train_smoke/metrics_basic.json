@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "selected_total": 505,
+    "train": 354,
+    "val": 75,
+    "test_reserved_not_used": 76,
+    "labels_train": {
+      "0": 219,
+      "1": 135
+    },
+    "labels_val": {
+      "0": 47,
+      "1": 28
+    }
+  },
+  "mode": "smoke",
+  "loaded": {
+    "train": 4,
+    "val": 4
+  },
+  "mask_area_fraction_mean": {
+    "train": 0.0740814208984375,
+    "val": 0.2971954345703125
+  },
+  "mask_area_fraction_min": {
+    "train": 0.04534912109375,
+    "val": 0.19464111328125
+  },
+  "mask_area_fraction_max": {
+    "train": 0.13336181640625,
+    "val": 0.369140625
+  }
+}

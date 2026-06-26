@@ -1,0 +1,5 @@
+2026-06-12 15:44:54.748253: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/usr/local/lib/python3.12/dist-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+Quantum post-hoc analysis written to /content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/analysis_grouped_quantum_densenet_channels/posthoc_topk4_fixed_channels_focal_valf1

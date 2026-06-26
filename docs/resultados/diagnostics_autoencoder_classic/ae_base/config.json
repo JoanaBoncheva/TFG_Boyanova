@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-06-04T02:19:32+00:00",
+  "script": "/content/qcnn_colab_package/scripts/train_grouped_autoencoder.py",
+  "strategy": "ae_base",
+  "manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+  "official_split": "data_splits/grouped_split_20260523_161200.csv",
+  "external_auto_good_csv": "/content/qcnn_colab_package/docs/auditoria/diagnostics_external_segmentation_colab/external_qc_candidates_best_val/auto_good_segmentation_candidates.csv",
+  "external_image_root": null,
+  "external_only": false,
+  "external_crop_mode": "bbox_from_csv",
+  "external_crop_margin": 0.08,
+  "epochs": 120,
+  "batch_size": 32,
+  "image_size": 128,
+  "latent_dim": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "mse",
+  "patience": 18,
+  "lr_scheduler": {
+    "name": "ReduceLROnPlateau",
+    "monitor": "val_loss",
+    "patience": 6,
+    "factor": 0.5,
+    "min_lr": 1e-06
+  },
+  "seed": 20260602,
+  "device": "auto",
+  "amp": true,
+  "augment_hflip_train_only": true,
+  "train_class": "all",
+  "dry_run": false,
+  "smoke": false,
+  "allow_training": true,
+  "eval_test_final": false,
+  "counts": {
+    "strategy": "ae_base",
+    "official_manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+    "train_rows_effective": 354,
+    "train_principal_rows": 354,
+    "train_external_rows": 0,
+    "val_rows": 75,
+    "test_reserved_not_used": 76,
+    "train_class_filter": "all",
+    "principal_train_label_counts": {
+      "0": 219,
+      "1": 135
+    },
+    "principal_val_label_counts": {
+      "0": 47,
+      "1": 28
+    },
+    "principal_test_label_counts": {
+      "1": 29,
+      "0": 47
+    },
+    "external_csv_exists": true,
+    "external_candidates": 90,
+    "external_usable": 90,
+    "external_unresolved_or_missing_images": 0,
+    "external_crop_mode": "bbox_from_csv"
+  },
+  "anti_leakage": {
+    "split_policy": "principal train/val/test are read from grouped_split; no split is reconstructed",
+    "selection": "checkpoint, LR scheduler and early stopping use validation loss only",
+    "test": "test is reserved and evaluated only with --eval-test-final after checkpoint_best_val.pt",
+    "external": "external Mendeley data is unlabeled train-only after QC; it is never validation or test",
+    "classifier_results": "DenseNet final test results are not used to select autoencoder hyperparameters"
+  }
+}

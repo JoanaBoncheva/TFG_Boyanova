@@ -1,0 +1,105 @@
+{
+  "quantum_root": "/content/qcnn_quantum_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604",
+  "quantum_manifest": "/content/qcnn_quantum_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604/quantum_manifest.csv",
+  "output_root": "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels",
+  "tag": "dry_run_manifest_channels",
+  "model_key": "quantum_densenet_topk4_preflight",
+  "params_json": null,
+  "epochs": 120,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "dropout_rate": 0.5,
+  "loss": "focal",
+  "focal_alpha": 0.6,
+  "focal_gamma": 3.5,
+  "selection_mode": "val_f1_rank",
+  "patience": 20,
+  "lr_patience": 7,
+  "lr_factor": 0.5,
+  "min_lr": 1e-06,
+  "threshold": 0.5,
+  "seed": 20260611,
+  "num_workers": 2,
+  "device": "auto",
+  "channel_mode": "list",
+  "top_k": 4,
+  "channels": "11,5,8,2",
+  "normalization": "train_standardize",
+  "weights": "imagenet",
+  "unfreeze_blocks": 0,
+  "train_conv0": true,
+  "reinit_conv0": true,
+  "limit_train": 0,
+  "limit_val": 0,
+  "limit_test": 0,
+  "dry_run": true,
+  "smoke": false,
+  "smoke_epochs": 1,
+  "smoke_limit_per_split": 4,
+  "allow_training": false,
+  "eval_test_final": false,
+  "tensorboard_log": null,
+  "histogram_every": 1,
+  "activation_histogram_batches": 1,
+  "script": "train_grouped_quantum_densenet_channels.py",
+  "output_dir": "/content/drive/MyDrive/qcnn_quantum_outputs_20260612_150500_quantum_densenet_topk4_valf1/results_grouped_quantum_densenet_channels/20260612_150521_quantum_densenet_topk4_preflight_dry_run_manifest_channels",
+  "params_source": null,
+  "input_representation": "closed_quantum_feature_maps_direct_channels",
+  "expected_quantum_channels": 12,
+  "expected_input_channels": 4,
+  "selected_channels": [
+    11,
+    5,
+    8,
+    2
+  ],
+  "normalization_contract": "train_standardize; statistics fitted on train only",
+  "densenet_contract": {
+    "architecture": "DenseNet121",
+    "pretrained_backbone": "imagenet",
+    "conv0_in_channels": 4,
+    "conv0_reinitialized": true,
+    "conv0_trainable": true,
+    "unfreeze_blocks": 0,
+    "method_note": "Quantum channels are not RGB; conv0 is adapted instead of pseudo-RGB channel packing."
+  },
+  "split_counts": {
+    "train": 354,
+    "val": 75,
+    "test": 76
+  },
+  "class_counts": {
+    "train": {
+      "0": 219,
+      "1": 135
+    },
+    "val": {
+      "0": 47,
+      "1": 28
+    },
+    "test": {
+      "1": 29,
+      "0": 47
+    }
+  },
+  "group_validation": {
+    "has_group_leakage": false,
+    "crossed_group_examples": {},
+    "group_counts": {
+      "train": 229,
+      "val": 50,
+      "test": 50
+    }
+  },
+  "selection_order": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "selection_contract": {
+    "channel_stats": "train_only",
+    "channel_selection": "train_only",
+    "checkpoint": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+    "scheduler": "validation loss",
+    "early_stopping": "val_f1 -> val_mcc -> val_pr_auc -> val_roc_auc -> -val_loss",
+    "test": "reserved unless --eval-test-final",
+    "posthoc_analysis": "TensorBoard, figures, embeddings/SVM, Grad-CAM and bootstrap are reporting-only and do not reopen model selection."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "config": {
+    "created_at": "2026-06-01T17:04:58+00:00",
+    "script": "/content/qcnn_colab_package/scripts/run_grouped_densenet_aug_final_suite.py",
+    "suite_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e",
+    "manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+    "strategies": [
+      "no_aug",
+      "online_aug",
+      "offline_classic_aug",
+      "offline_minority_balance_aug"
+    ],
+    "dry_run": false,
+    "smoke": false,
+    "tensorboard_log": true,
+    "histogram_every": 1,
+    "activation_histogram_batches": 1,
+    "continues_after_failure": true,
+    "test_usage_contract": "test evaluated only inside branch after best validation checkpoint",
+    "summary": {
+      "completed": 4,
+      "dry_run_ok": 0,
+      "failed": 0,
+      "total_attempted": 4
+    }
+  },
+  "branches": [
+    {
+      "strategy": "no_aug",
+      "status": "completed",
+      "returncode": 0,
+      "params_source": "embedded_known_params",
+      "output_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_170520_no_aug_colab_final_200e_no_aug",
+      "stdout_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/no_aug.stdout.log",
+      "stderr_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/no_aug.stderr.log",
+      "started_at": "2026-06-01T17:04:58+00:00",
+      "finished_at": "2026-06-01T17:09:16+00:00",
+      "duration_seconds": 257.554,
+      "command": "/usr/bin/python3 /content/qcnn_colab_package/scripts/train_grouped_densenet_aug_final.py --strategy no_aug --manifest /content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv --output-root /content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs --tag colab_final_200e_no_aug --epochs 200 --patience 30 --lr-patience 8 --lr-factor 0.5 --min-lr 1e-07 --target-size 128 --num-workers 2 --seed 42 --selection-mode val_rank --histogram-every 1 --activation-histogram-batches 1 --use-known-optuna-params"
+    },
+    {
+      "strategy": "online_aug",
+      "status": "completed",
+      "returncode": 0,
+      "params_source": "embedded_known_params",
+      "output_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_170934_online_aug_colab_final_200e_online_aug",
+      "stdout_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/online_aug.stdout.log",
+      "stderr_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/online_aug.stderr.log",
+      "started_at": "2026-06-01T17:09:16+00:00",
+      "finished_at": "2026-06-01T17:15:30+00:00",
+      "duration_seconds": 373.545,
+      "command": "/usr/bin/python3 /content/qcnn_colab_package/scripts/train_grouped_densenet_aug_final.py --strategy online_aug --manifest /content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv --output-root /content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs --tag colab_final_200e_online_aug --epochs 200 --patience 30 --lr-patience 8 --lr-factor 0.5 --min-lr 1e-07 --target-size 128 --num-workers 2 --seed 42 --selection-mode val_rank --histogram-every 1 --activation-histogram-batches 1 --use-known-optuna-params"
+    },
+    {
+      "strategy": "offline_classic_aug",
+      "status": "completed",
+      "returncode": 0,
+      "params_source": "embedded_known_params",
+      "output_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_171549_offline_classic_aug_colab_final_200e_offline_classic_aug",
+      "stdout_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/offline_classic_aug.stdout.log",
+      "stderr_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/offline_classic_aug.stderr.log",
+      "started_at": "2026-06-01T17:15:30+00:00",
+      "finished_at": "2026-06-01T17:29:30+00:00",
+      "duration_seconds": 840.514,
+      "command": "/usr/bin/python3 /content/qcnn_colab_package/scripts/train_grouped_densenet_aug_final.py --strategy offline_classic_aug --manifest /content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv --output-root /content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs --tag colab_final_200e_offline_classic_aug --epochs 200 --patience 30 --lr-patience 8 --lr-factor 0.5 --min-lr 1e-07 --target-size 128 --num-workers 2 --seed 42 --selection-mode val_rank --histogram-every 1 --activation-histogram-batches 1 --use-known-optuna-params"
+    },
+    {
+      "strategy": "offline_minority_balance_aug",
+      "status": "completed",
+      "returncode": 0,
+      "params_source": "embedded_known_params",
+      "output_dir": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs/20260601_172949_offline_minority_balance_aug_colab_final_200e_offline_minority_balance_aug",
+      "stdout_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/offline_minority_balance_aug.stdout.log",
+      "stderr_log": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/logs/offline_minority_balance_aug.stderr.log",
+      "started_at": "2026-06-01T17:29:30+00:00",
+      "finished_at": "2026-06-01T17:32:53+00:00",
+      "duration_seconds": 202.694,
+      "command": "/usr/bin/python3 /content/qcnn_colab_package/scripts/train_grouped_densenet_aug_final.py --strategy offline_minority_balance_aug --manifest /content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv --output-root /content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug/20260601_grouped_densenet_aug_final_200e/runs --tag colab_final_200e_offline_minority_balance_aug --epochs 200 --patience 30 --lr-patience 8 --lr-factor 0.5 --min-lr 1e-07 --target-size 128 --num-workers 2 --seed 42 --selection-mode val_rank --histogram-every 1 --activation-histogram-batches 1 --use-known-optuna-params"
+    }
+  ]
+}

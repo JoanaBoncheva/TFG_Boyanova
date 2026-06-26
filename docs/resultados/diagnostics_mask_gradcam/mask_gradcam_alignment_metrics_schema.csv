@@ -1,0 +1,60 @@
+column,description
+model_key,"Modelo evaluado, por ejemplo densenet0"
+run_dir,Run/checkpoint usado
+split,Split del grouped_split
+ref,Referencia/caso
+filename,Imagen ROI o entrada evaluada
+mask_source_path,Ruta externa de mask.jpg usada solo como fuente local
+original_source_path,Ruta externa de original.jpg usada solo como fuente local
+stage,Estadio original
+label,Label remapeada
+pred,Prediccion del modelo
+prob_class_1,Probabilidad clase 1
+correct,Si la prediccion coincide con label
+error_type,TN TP FP FN u otro
+target_layer,Capa Grad-CAM
+gradcam_class,Clase usada para Grad-CAM
+original_width_px,Ancho de original.jpg
+original_height_px,Alto de original.jpg
+mask_width_px,Ancho de mask.jpg antes de transformar
+mask_height_px,Alto de mask.jpg antes de transformar
+bbox_xmin,X minimo de mascara irregular antes de margen
+bbox_ymin,Y minimo de mascara irregular antes de margen
+bbox_xmax,X maximo de mascara irregular antes de margen
+bbox_ymax,Y maximo de mascara irregular antes de margen
+margin_px,Margen aplicado al bbox
+crop_xmin,X minimo tras margen
+crop_ymin,Y minimo tras margen
+crop_xmax,X maximo tras margen
+crop_ymax,Y maximo tras margen
+crop_width_px,Ancho del crop
+crop_height_px,Alto del crop
+pad_left_px,Padding izquierdo aplicado antes del resize final
+pad_top_px,Padding superior aplicado antes del resize final
+pad_right_px,Padding derecho aplicado antes del resize final
+pad_bottom_px,Padding inferior aplicado antes del resize final
+input_width_px,Ancho final que ve el modelo
+input_height_px,Alto final que ve el modelo
+mask_area_px,Area de mascara irregular transformada
+cam_energy_total,Suma de Grad-CAM normalizada
+cam_energy_inside_mask,Suma Grad-CAM dentro de mascara
+cam_energy_outside_mask,Suma Grad-CAM fuera de mascara
+cam_energy_inside_fraction,Fraccion de energia dentro de mascara
+cam_mean_inside_mask,Media Grad-CAM dentro de mascara
+cam_mean_outside_mask,Media Grad-CAM fuera de mascara
+cam_inside_outside_ratio,Ratio media dentro/fuera
+cam_argmax_in_mask,Si el maximo de Grad-CAM cae dentro de mascara
+cam_peak_distance_to_mask_px,Distancia del pico Grad-CAM a la mascara si cae fuera
+cam_centroid_x,Centroide ponderado Grad-CAM x
+cam_centroid_y,Centroide ponderado Grad-CAM y
+mask_centroid_x,Centroide mascara x
+mask_centroid_y,Centroide mascara y
+centroid_distance_px,Distancia entre centroides
+top10_iou,IoU mascara vs top 10 por ciento del heatmap
+top20_iou,IoU mascara vs top 20 por ciento del heatmap
+top30_iou,IoU mascara vs top 30 por ciento del heatmap
+top10_dice,Dice mascara vs top 10 por ciento del heatmap
+top20_dice,Dice mascara vs top 20 por ciento del heatmap
+top30_dice,Dice mascara vs top 30 por ciento del heatmap
+visual_alignment_approved,Revision manual de alineacion aprobada
+notes,Notas de revision

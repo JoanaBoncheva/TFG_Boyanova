@@ -1,0 +1,34 @@
+{
+  "output_dir": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel",
+  "outputs": {
+    "metric_table": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/downstream_metric_table.csv",
+    "selected_models": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/selected_downstream_models.csv",
+    "manifest_outputs": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/manifest_outputs.csv",
+    "feature_tables": [
+      {
+        "ae_label": "AE_base",
+        "model_key": "offline_classic_aug",
+        "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/combined_features_AE_base_offline_classic_aug.csv",
+        "rows": "429"
+      },
+      {
+        "ae_label": "AE_base",
+        "model_key": "offline_minority_balance_aug",
+        "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/combined_features_AE_base_offline_minority_balance_aug.csv",
+        "rows": "429"
+      },
+      {
+        "ae_label": "AE_external_unsup",
+        "model_key": "offline_classic_aug",
+        "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/combined_features_AE_external_unsup_offline_classic_aug.csv",
+        "rows": "429"
+      },
+      {
+        "ae_label": "AE_external_unsup",
+        "model_key": "offline_minority_balance_aug",
+        "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_downstream/20260604_033045_ae_densenet_downstream_ae_vs_selected_densenet_val_only_caselevel/combined_features_AE_external_unsup_offline_minority_balance_aug.csv",
+        "rows": "429"
+      }
+    ]
+  }
+}

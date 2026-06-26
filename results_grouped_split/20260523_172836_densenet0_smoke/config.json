@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-05-23T17:28:36",
+  "model_key": "densenet0",
+  "model_label": "0blk Optuna refiltrado",
+  "tag": "smoke",
+  "manifest": "C:\\Users\\ralr1\\Desktop\\CD\\TFG_JOANA\\qcnn\\data_splits\\grouped_split_20260523_161200.csv",
+  "output_dir": "C:\\Users\\ralr1\\Desktop\\CD\\TFG_JOANA\\qcnn\\results_grouped_split\\20260523_172836_densenet0_smoke",
+  "target_size": 128,
+  "epochs": 2,
+  "batch_size": 16,
+  "num_workers": 0,
+  "seed": 42,
+  "device": "cpu",
+  "n_images": 505,
+  "split_counts": {
+    "train": 354,
+    "val": 75,
+    "test": 76
+  },
+  "class_counts": {
+    "train": {
+      "0": 219,
+      "1": 135
+    },
+    "val": {
+      "0": 47,
+      "1": 28
+    },
+    "test": {
+      "0": 47,
+      "1": 29
+    }
+  },
+  "group_counts": {
+    "train": 229,
+    "val": 50,
+    "test": 50
+  },
+  "crossed_groups": 0,
+  "test_crossed_groups": 0,
+  "model_config": {
+    "label": "0blk Optuna refiltrado",
+    "apply_clahe": false,
+    "unfreeze_blocks": 0,
+    "dropout_rate": 0.4979,
+    "optimizer": "AdamW",
+    "lr": 0.0005,
+    "weight_decay": 0.0013,
+    "loss": "FocalLoss(alpha=0.7, gamma=3.5)",
+    "focal_alpha": 0.7,
+    "focal_gamma": 3.5,
+    "batch_size": 16,
+    "selection_metric": "val_f1"
+  },
+  "augmentation": "none",
+  "clahe_applied_in_memory": false,
+  "selection_metric": "val_f1",
+  "best_epoch": 1,
+  "best_val_f1": 0.5684210526315789
+}

@@ -1,0 +1,19 @@
+artifact,description,selection_role
+config.json,frozen QAE config and guardrails,audit
+selected_channels.json,channels used by the autoencoder,train_only
+channel_stats_train.csv,train-only channel stats,train_only
+manifest_used_autoencoder.csv,train/val/test manifest usage,audit
+history.csv,train/val reconstruction loss history,validation_only
+checkpoint_best_val.pt,checkpoint selected by val_loss,validation_only
+checkpoint_last.pt,last checkpoint,audit
+reconstruction_metrics_train_val_test.csv,split reconstruction metrics,final_report
+reconstruction_errors_all_splits.csv,case-level reconstruction errors,downstream_features
+run_summary.json,QAE run summary,audit
+tensorboard/,TensorBoard logs,posthoc_report
+embeddings_train.npz,train latent embeddings,downstream_features
+embeddings_train_metadata.csv,train embedding metadata,audit
+embeddings_val.npz,val latent embeddings,downstream_features
+embeddings_val_metadata.csv,val embedding metadata,audit
+embeddings_test.npz,test latent embeddings,downstream_features
+embeddings_test_metadata.csv,test embedding metadata,audit
+reconstruction_examples_val.png,validation reconstruction examples,posthoc_report

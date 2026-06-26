@@ -1,0 +1,57 @@
+{
+  "created_from": [
+    "final_grouped_densenet_aug_analysis-20260602T134013Z-3-001.zip",
+    "external_mendeley_qc_candidates_best_val.zip",
+    "external_mendeley_inference_best_val.zip"
+  ],
+  "total_files": 252,
+  "total_bytes": 67343174,
+  "categories": {
+    "augmentacion_final": {
+      "files": 68,
+      "bytes": 32792343
+    },
+    "segmentacion_qc_overview": {
+      "files": 2,
+      "bytes": 5904262
+    },
+    "segmentacion_auto_good_overlay": {
+      "files": 90,
+      "bytes": 27877949
+    },
+    "segmentacion_auto_good_mask": {
+      "files": 90,
+      "bytes": 122651
+    },
+    "segmentacion_auto_good_contact_sheet": {
+      "files": 1,
+      "bytes": 644001
+    },
+    "segmentacion_auto_good_contact_sheet_manifest": {
+      "files": 1,
+      "bytes": 1968
+    }
+  },
+  "excluded_heavy_artifacts": [
+    {
+      "path": "training_augmentedcolab/final_grouped_densenet_aug-20260602T134009Z-3-001.zip",
+      "reason": "pesos/checkpoints/eventos; 250 MB; zip original queda local no versionado"
+    },
+    {
+      "path": "training_augmentedcolab/final_grouped_densenet_aug_analysis-20260602T134013Z-3-001.zip",
+      "reason": "se extrajeron figuras/CSV compactos; zip completo no versionado"
+    },
+    {
+      "path": "segmentation_colab/external_mendeley_qc_candidates_best_val.zip",
+      "reason": "se extrajeron overlays/mascaras auto-good; zip completo no versionado"
+    },
+    {
+      "path": "segmentation_colab/external_mendeley_inference_best_val.zip",
+      "reason": "se extrajeron figuras QC globales; zip completo no versionado"
+    },
+    {
+      "path": "training_augmentedcolab/training_augs.ipynb",
+      "reason": "108 MB por recursos TensorBoard/Colab embebidos; se crea training_augs_outputs_cleared.ipynb"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "runs": [
+    "quantum_densenet_mitop4_mcc_alpha03_06"
+  ],
+  "embedding_runs": 1,
+  "gradcam_rows": 8,
+  "bootstrap_requested": true,
+  "test_analysis_allowed": true
+}

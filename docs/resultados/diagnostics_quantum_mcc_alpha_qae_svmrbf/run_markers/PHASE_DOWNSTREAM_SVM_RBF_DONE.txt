@@ -1,0 +1,5 @@
+RUN_ID=20260615_161954_quantum_mcc_alpha_qae_svmrbf
+DOWNSTREAM_RBF_DIR=/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/downstream/20260615_171356_qae_svm_rbf_valroc_with_mitop4_mcc_logits
+SELECTION_MODEL=svm_rbf
+SELECTION_ORDER=val_roc_auc,val_f1,val_mcc,val_pr_auc
+FINISHED_AT=2026-06-15T17:14:32+00:00

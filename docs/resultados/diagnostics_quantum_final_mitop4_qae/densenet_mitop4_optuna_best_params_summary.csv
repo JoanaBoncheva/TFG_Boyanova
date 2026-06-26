@@ -1,0 +1,2 @@
+trial_number,val_f1,val_mcc,val_pr_auc,val_roc_auc,val_loss,best_epoch_median,param_dropout_rate,param_learning_rate,param_weight_decay,param_batch_size,param_focal_alpha,param_focal_gamma,param_loss,param_channel_mode,param_top_k,param_channels,param_normalization,param_weights,param_unfreeze_blocks,param_train_conv0,param_reinit_conv0
+16,0.5636854224894092,0.10573911652633218,0.4576896394917041,0.556996650924967,0.0774958742161592,5,0.6043496750624069,0.000995055107301809,0.0009965066744753606,32,0.9,1.5,focal,list,,"2,5,10,11",train_standardize,imagenet,0,True,True

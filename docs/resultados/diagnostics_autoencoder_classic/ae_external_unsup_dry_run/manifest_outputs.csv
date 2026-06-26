@@ -1,0 +1,8 @@
+artifact,description,selection_role
+config.json,frozen AE run configuration,audit
+manifest_used_autoencoder.csv,train/val plus reserved test manifest,audit
+history.csv,epoch loss/LR history if training was run,validation_only
+checkpoint_best_val.pt,checkpoint selected by validation loss only,validation_only
+reconstruction_metrics_train_val_test.csv,aggregate reconstruction metrics; test only if explicitly enabled,final_test_once
+reconstruction_by_case_<split>.csv,per-case reconstruction metrics for downstream analysis; test only if explicitly enabled,validation_only_or_final_test_once
+metrics_basic.json,summary metrics and counts,audit

@@ -1,0 +1,49 @@
+model_a,model_a_label,model_b,model_b_label,metric,point_delta_a_minus_b,bootstrap_mean_delta,ci95_low,ci95_high,p_delta_gt_0,n_bootstrap_valid
+no_aug,Sin augmentacion,online_aug,Augmentacion online,accuracy,-0.11842105263157898,-0.1224736842105263,-0.25000000000000006,0.013157894736842035,0.028,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,precision,-0.1135531135531136,-0.11734033362548121,-0.246297119487909,0.00227750190985484,0.027,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,sensitivity,-0.2068965517241379,-0.2121795470340993,-0.40625,0.0,0.013,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,specificity,-0.06382978723404265,-0.06758691898059359,-0.2608695652173913,0.1111742424242423,0.201,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,f1,-0.14913007456503724,-0.15360065883157084,-0.29388658674599216,-0.015892280109525647,0.013,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,mcc,-0.2648105860479404,-0.27357176433770813,-0.5310225310853832,-0.024743956541634905,0.017,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,roc_auc,-0.08363903154805585,-0.08661866486381684,-0.22360882137154195,0.04507898034560075,0.11,1000
+no_aug,Sin augmentacion,online_aug,Augmentacion online,pr_auc,0.06285514957854932,0.04293111695120014,-0.1196165676456166,0.2047542421700801,0.721,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,accuracy,-0.1842105263157895,-0.1879736842105263,-0.3026315789473685,-0.07894736842105265,0.0,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,precision,-0.18974358974358974,-0.193879737768795,-0.31876179919908465,-0.07775641025641028,0.0,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,sensitivity,-0.1724137931034483,-0.17889068187295395,-0.36363636363636365,0.0,0.024,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,specificity,-0.19148936170212771,-0.19439948421408684,-0.34092294900221726,-0.05879524886877832,0.002,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,f1,-0.18566176470588236,-0.19048455912948184,-0.3214393052302888,-0.05972216308281886,0.002,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,mcc,-0.35482510769047837,-0.3638103991775943,-0.6012875007307142,-0.13485485620333043,0.0,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,roc_auc,-0.09757887013939837,-0.09995826694940642,-0.21153985507246378,0.0015686274509803006,0.027,1000
+no_aug,Sin augmentacion,offline_classic_aug,Augmentacion offline clasica,pr_auc,0.05546759728543982,0.03655919302499295,-0.09382014914560981,0.16640566803877613,0.716,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,accuracy,-0.1842105263157895,-0.18626315789473685,-0.3026315789473685,-0.06578947368421051,0.0,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,precision,-0.20264681555004138,-0.20502305430320153,-0.34838862628384687,-0.07404773891538607,0.0,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,sensitivity,-0.10344827586206895,-0.1045344418877308,-0.28,0.07999999999999996,0.084,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,specificity,-0.23404255319148937,-0.23649945111511256,-0.3958333333333333,-0.07839366515837101,0.002,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,f1,-0.16274509803921566,-0.16389415434493343,-0.2996897546897547,-0.02937822497420019,0.012,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,mcc,-0.33463142818003067,-0.3384625990554209,-0.5718364466099699,-0.09237943623106028,0.0,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,roc_auc,-0.15113719735876752,-0.15237136042487356,-0.268534868092505,-0.050755411255411394,0.001,1000
+no_aug,Sin augmentacion,offline_minority_balance_aug,Balanceo minoritario offline,pr_auc,-0.07910966913288131,-0.08005571648016005,-0.21351119033238897,0.04683822569309103,0.103,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,accuracy,-0.06578947368421051,-0.0655,-0.18421052631578938,0.052631578947368474,0.102,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,precision,-0.07619047619047614,-0.0765394041433138,-0.2078392754456584,0.04426486227245237,0.098,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,sensitivity,0.03448275862068961,0.03328886516114533,-0.1071428571428571,0.19354838709677413,0.574,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,specificity,-0.12765957446808507,-0.12681256523349327,-0.2830862533692723,0.023255813953488306,0.037,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,f1,-0.03653169014084512,-0.03688390029791099,-0.16012455334076295,0.08024937247626329,0.257,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,mcc,-0.09001452164253793,-0.09023863483988613,-0.30457021605670015,0.12578877368063027,0.201,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,roc_auc,-0.013939838591342513,-0.01333960208558958,-0.12000807043286855,0.0873933747207029,0.402,1000
+online_aug,Augmentacion online,offline_classic_aug,Augmentacion offline clasica,pr_auc,-0.007387552293109501,-0.0063719239262071915,-0.13366687504393632,0.11745102160498687,0.457,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,accuracy,-0.06578947368421051,-0.06378947368421052,-0.19736842105263164,0.07894736842105265,0.153,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,precision,-0.08909370199692779,-0.0876827206777203,-0.25520133602030154,0.06045406732117807,0.126,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,sensitivity,0.10344827586206895,0.10764510514636849,-0.07692307692307687,0.33333333333333337,0.819,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,specificity,-0.17021276595744672,-0.16891253213451896,-0.35142173423423423,0.021751207729468574,0.028,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,f1,-0.013615023474178423,-0.010293495513362588,-0.15698241061314452,0.14379918264423283,0.445,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,mcc,-0.06982084213209028,-0.06489083471771277,-0.3309621113341823,0.1947841489751741,0.321,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,roc_auc,-0.06749816581071166,-0.06575269556105671,-0.20930506155950768,0.07105862580197513,0.167,1000
+online_aug,Augmentacion online,offline_minority_balance_aug,Balanceo minoritario offline,pr_auc,-0.14196481871143063,-0.1229868334313602,-0.26257072417402033,0.01872368136556155,0.04,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,accuracy,0.0,0.0017105263157894761,-0.10559210526315797,0.10526315789473695,0.47,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,precision,-0.012903225806451646,-0.011143316534406488,-0.1620238095238095,0.1339299397920088,0.436,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,sensitivity,0.06896551724137934,0.07435623998522317,-0.1000862068965518,0.2758620689655172,0.712,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,specificity,-0.04255319148936165,-0.042099966901025694,-0.1914893617021276,0.10875603864734298,0.237,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,f1,0.022916666666666696,0.026590404784548403,-0.10884972170686458,0.169994944437385,0.642,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,mcc,0.02019367951044765,0.02534780012217336,-0.20322818205207774,0.2521176713433753,0.587,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,roc_auc,-0.05355832721936915,-0.05241309347546714,-0.14529201082368912,0.04330859162847424,0.128,1000
+offline_classic_aug,Augmentacion offline clasica,offline_minority_balance_aug,Balanceo minoritario offline,pr_auc,-0.13457726641832113,-0.11661490950515299,-0.24186329681016838,0.012557999470149817,0.031,1000

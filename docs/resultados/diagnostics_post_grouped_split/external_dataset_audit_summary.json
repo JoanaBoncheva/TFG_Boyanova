@@ -1,0 +1,6 @@
+{
+  "external_dir": "data_aug/malignant_lesions_foraug",
+  "available": false,
+  "message": "Directory data_aug/malignant_lesions_foraug is not available in this workspace.",
+  "recommendation": "Do not mix external data. Keep as pending audit until files, provenance and ROI policy are present."
+}

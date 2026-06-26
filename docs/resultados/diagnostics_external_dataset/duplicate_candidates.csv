@@ -1,0 +1,2 @@
+candidate_type,left_dataset,left_path,left_filename,right_dataset,right_path,right_filename,sha256_match,dhash_distance,phash_distance,combined_distance,notes
+perceptual_internal_external,external_malignant_lesions_foraug,/home/boyanova/joana/servidor/Datos/malignant_lesions_foraug/91.jpg,91.jpg,external_malignant_lesions_foraug,/home/boyanova/joana/servidor/Datos/malignant_lesions_foraug/125.jpg,125.jpg,False,12,8,20,Revision manual 2026-05-31: usuario confirma duplicado visual identico para 91.jpg/125.jpg; SHA256 distinto. Candidato detectado por dHash <= 8 o pHash <= 8

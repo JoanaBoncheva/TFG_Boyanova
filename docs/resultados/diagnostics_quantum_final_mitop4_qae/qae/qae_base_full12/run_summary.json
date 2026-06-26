@@ -1,0 +1,71 @@
+{
+  "best_epoch": 83,
+  "best_val_loss": 0.48652712265650433,
+  "selected_channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "train_class": "all",
+  "metrics": [
+    {
+      "split": "train",
+      "n": 354,
+      "loss": 0.35238983435819377,
+      "mse": 0.3523898365470649,
+      "mae": 0.4402774024312779,
+      "rmse": 0.5861847805606444,
+      "mse_label0": 0.3273978021727305,
+      "mae_label0": 0.4228300182786706,
+      "mse_label1": 0.39293247008765186,
+      "mae_label1": 0.46858093672328527
+    },
+    {
+      "split": "val",
+      "n": 75,
+      "loss": 0.4865270972251892,
+      "mse": 0.4865271234512329,
+      "mae": 0.528670163154602,
+      "rmse": 0.6892344359556833,
+      "mse_label0": 0.47199095722208634,
+      "mae_label0": 0.5216816314991485,
+      "mse_label1": 0.5109271167644432,
+      "mae_label1": 0.5404009127191135
+    },
+    {
+      "split": "test",
+      "n": 76,
+      "loss": 0.4557149959237952,
+      "mse": 0.4557149908260295,
+      "mae": 0.5103818435025843,
+      "rmse": 0.6661545618584281,
+      "mse_label0": 0.41718146712222,
+      "mae_label0": 0.48923248211120035,
+      "mse_label1": 0.5181658740701347,
+      "mae_label1": 0.544658394723103
+    }
+  ],
+  "embedding_exports": {
+    "train": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss/embeddings_train.npz",
+    "val": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss/embeddings_val.npz",
+    "test": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss/embeddings_test.npz"
+  },
+  "example_figures": [
+    "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/qae/20260614_215841_qae_base_full12_base_full12_val_loss/reconstruction_examples_val.png"
+  ],
+  "tensorboard_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/tensorboard/qae_base_full12",
+  "anti_leakage_notes": [
+    "Checkpoint selected by validation loss only.",
+    "Test exported only if --eval-test-final was passed after freezing AE protocol.",
+    "No external/Mendeley data used in this compact final phase."
+  ]
+}

@@ -1,0 +1,2 @@
+selected_model,selected_params,selected_threshold,selection_order,selection_model_constraint,n_features,val_n,val_threshold,val_accuracy,val_precision,val_sensitivity,val_specificity,val_f1,val_mcc,val_tn,val_fp,val_fn,val_tp,val_roc_auc,val_pr_auc
+svm_rbf,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf""}",0.4,val_roc_auc -> val_f1 -> val_mcc -> val_pr_auc,svm_rbf,177,75,0.4,0.5066666666666667,0.41509433962264153,0.7857142857142857,0.3404255319148936,0.5432098765432098,0.13400804399207905,16,31,6,22,0.5379939209726443,0.425766634460216

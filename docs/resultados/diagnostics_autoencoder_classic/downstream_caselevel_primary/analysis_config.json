@@ -1,0 +1,22 @@
+{
+  "script": "/content/qcnn_colab_package/scripts/analyze_autoencoder_densenet_downstream.py",
+  "ae_runs": [
+    {
+      "label": "AE_base",
+      "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip"
+    },
+    {
+      "label": "AE_external_unsup",
+      "path": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip"
+    }
+  ],
+  "densenet_predictions_csv": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug_analysis/20260601_grouped_densenet_aug_final_200e_analysis/diagnostics/predictions_all_runs_all_splits_caselevel.csv",
+  "densenet_run_dirs": [],
+  "selected_densenet_models": [
+    "offline_classic_aug",
+    "offline_minority_balance_aug"
+  ],
+  "max_embedding_components": 16,
+  "allow_test": false,
+  "dry_run": false
+}

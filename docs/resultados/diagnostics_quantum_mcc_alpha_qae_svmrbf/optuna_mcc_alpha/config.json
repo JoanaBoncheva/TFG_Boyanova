@@ -1,0 +1,48 @@
+{
+  "script": "optuna_grouped_quantum_densenet_channels.py",
+  "quantum_manifest": "/content/qcnn_quantum_final_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604/quantum_manifest.csv",
+  "output_dir": "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/optuna_results/20260615_162030_quantum_densenet_list_mitop4_mcc_alpha03_06",
+  "args": {
+    "quantum_root": "/content/qcnn_quantum_final_work/quantum_closed_grouped_128_str2_closed128_str2_numpy_final_20260604",
+    "quantum_manifest": null,
+    "output_root": "/content/drive/MyDrive/qcnn_quantum_final_20260615_161954_quantum_mcc_alpha_qae_svmrbf/optuna_results",
+    "tag": "mitop4_mcc_alpha03_06",
+    "study_name": null,
+    "trials": 20,
+    "epochs": 50,
+    "patience": 8,
+    "cv_folds": 3,
+    "loss": "focal",
+    "channel_mode": "list",
+    "top_k": 4,
+    "channels": "2,5,10,11",
+    "normalization": "train_standardize",
+    "weights": "imagenet",
+    "unfreeze_blocks": 0,
+    "train_conv0": true,
+    "reinit_conv0": true,
+    "lr_patience": 5,
+    "lr_factor": 0.5,
+    "min_lr": 1e-06,
+    "threshold": 0.5,
+    "seed": 42,
+    "num_workers": 2,
+    "device": "cuda",
+    "no_pruner": true,
+    "pruner_startup_trials": 5,
+    "smoke": false,
+    "dry_run": false
+  },
+  "selection_order": [
+    "val_mcc",
+    "val_f1",
+    "val_pr_auc"
+  ],
+  "fold_checkpoint_selection_mode": "val_mcc_rank",
+  "fold_checkpoint_selection_order": "val_mcc -> val_f1 -> val_pr_auc -> val_roc_auc -> -val_loss",
+  "focal_alpha_space_if_focal": [
+    0.3,
+    0.6
+  ],
+  "test_usage": "official test split not loaded; not used for Optuna scheduler early stopping params loss thresholds or strategy"
+}

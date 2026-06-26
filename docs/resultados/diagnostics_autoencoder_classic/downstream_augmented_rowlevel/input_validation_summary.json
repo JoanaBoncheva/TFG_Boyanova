@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-06-04T03:17:57+00:00",
+  "allow_test": false,
+  "dry_run": false,
+  "selected_densenet_models": [
+    "offline_classic_aug",
+    "offline_minority_balance_aug"
+  ],
+  "ae_runs": [
+    {
+      "label": "AE_base",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip",
+      "exists": true,
+      "missing_required_files": [],
+      "principal_rows_for_supervised_downstream": 429,
+      "external_rows_seen_and_excluded": 0,
+      "embedding_dim": 128,
+      "splits": {
+        "train": 354,
+        "val": 75
+      }
+    },
+    {
+      "label": "AE_external_unsup",
+      "run_dir": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_025212_ae_external_unsup_ae_external_unsup_128_latent128_hflip",
+      "exists": true,
+      "missing_required_files": [],
+      "principal_rows_for_supervised_downstream": 429,
+      "external_rows_seen_and_excluded": 90,
+      "embedding_dim": 128,
+      "splits": {
+        "train": 354,
+        "val": 75
+      }
+    }
+  ],
+  "densenet_predictions": {
+    "densenet_predictions_csv": "/content/drive/MyDrive/qcnn_colab/final_grouped_densenet_aug_analysis/20260601_grouped_densenet_aug_final_200e_analysis/diagnostics/predictions_all_runs_all_splits.csv",
+    "densenet_run_dirs": [],
+    "prediction_rows": 3874,
+    "models_present": [
+      "no_aug",
+      "offline_classic_aug",
+      "offline_minority_balance_aug",
+      "online_aug"
+    ],
+    "splits_present": [
+      "test",
+      "train",
+      "val"
+    ]
+  },
+  "anti_leakage": {
+    "external_mendeley": "excluded from supervised downstream; only principal_roi rows with labels are joined",
+    "selection": "logistic C selected on validation only",
+    "test": "test rows are ignored unless --allow-test is passed"
+  }
+}

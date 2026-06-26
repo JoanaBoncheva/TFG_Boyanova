@@ -1,0 +1,3 @@
+RUN_ID=20260614_211727_quantum_final_mitop4_qae
+DOWNSTREAM_DIR=/content/drive/MyDrive/qcnn_quantum_final_20260614_211727_quantum_final_mitop4_qae/downstream/20260614_221306_qae_base_class01_with_mitop4_logits
+FINISHED_AT=2026-06-14T22:13:23+00:00

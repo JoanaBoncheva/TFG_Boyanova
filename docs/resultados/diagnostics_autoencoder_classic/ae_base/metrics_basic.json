@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "strategy": "ae_base",
+    "official_manifest": "/content/qcnn_colab_package/data_splits/grouped_split_20260523_161200.csv",
+    "train_rows_effective": 354,
+    "train_principal_rows": 354,
+    "train_external_rows": 0,
+    "val_rows": 75,
+    "test_reserved_not_used": 76,
+    "train_class_filter": "all",
+    "principal_train_label_counts": {
+      "0": 219,
+      "1": 135
+    },
+    "principal_val_label_counts": {
+      "0": 47,
+      "1": 28
+    },
+    "principal_test_label_counts": {
+      "1": 29,
+      "0": 47
+    },
+    "external_csv_exists": true,
+    "external_candidates": 90,
+    "external_usable": 90,
+    "external_unresolved_or_missing_images": 0,
+    "external_crop_mode": "bbox_from_csv"
+  },
+  "mode": "train",
+  "device": "cuda",
+  "best_epoch": 88,
+  "best_val_loss": 0.012644032401343187,
+  "history_rows": 106,
+  "final_train": {
+    "loss": 0.006373735168412075,
+    "mse": 0.006373735168412075,
+    "mae": 0.05746615899063773,
+    "batches": 12,
+    "n": 354
+  },
+  "final_val": {
+    "loss": 0.012644032401343187,
+    "mse": 0.012644032401343187,
+    "mae": 0.08160637597242991,
+    "batches": 3,
+    "n": 75
+  },
+  "test_final": null,
+  "reconstruction_examples_val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip/reconstruction_examples_val.png",
+  "reconstruction_by_case_exports": {
+    "train": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip/reconstruction_by_case_train.csv",
+    "val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip/reconstruction_by_case_val.csv"
+  },
+  "embedding_exports": {
+    "train": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip/embeddings_train.npz",
+    "val": "/content/drive/MyDrive/qcnn_colab/autoencoder_grouped/20260604_021932_ae_base_ae_base_128_latent128_hflip/embeddings_val.npz"
+  }
+}

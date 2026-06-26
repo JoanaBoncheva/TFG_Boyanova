@@ -1,0 +1,15 @@
+artifact,description,selection_role
+config.json,Run configuration and anti-leakage protocol,audit
+selected_channels.json,Selected quantum channels and train-only ranking,train_only
+channel_stats_train.csv,Per-channel statistics fitted on train only,train_only
+history.csv,Train/validation metrics by epoch,validation_monitoring
+checkpoint_best_val.pt,Best checkpoint selected by validation ranking,validation_only
+model_state.pt,Recovered state dict loaded from best validation checkpoint,final_model
+metrics_train_val_test.csv,Final metrics after loading best validation checkpoint,final_reporting
+predictions_all_splits.csv,Per-image predictions after loading best validation checkpoint,final_reporting
+confusion_matrix_train.csv,Train confusion matrix,reporting
+confusion_matrix_val.csv,Validation confusion matrix,reporting
+confusion_matrix_test.csv,Test confusion matrix evaluated once after best checkpoint,final_reporting
+figures/,"History, confusion, ROC/PR and probability histogram figures",reporting
+run_summary.json,Recovered run summary and guardrails,audit
+artifact_index.txt,Full file index for this run,audit

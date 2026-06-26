@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-05-31T19:06:12+02:00",
+  "status": "frozen_before_final_batch_pending_visual_approval",
+  "model_key": "densenet0",
+  "model_label": "0blk Optuna refiltrado",
+  "run_dir": "/home/boyanova/joana/servidor/Dev/qcnn/results_grouped_split/20260524_135032_densenet0_full_cpu",
+  "official_split": "/home/boyanova/joana/servidor/Dev/qcnn/data_splits/grouped_split_20260523_161200.csv",
+  "segmentation_root": "/home/boyanova/joana/servidor/Datos/segmentacion_resultados",
+  "target_size": 128,
+  "spatial_preprocessing_image": "classicdata_RGB ROI -> PIL contrast 1.5 -> square replicate padding -> Lanczos resize 128 -> [0,1]",
+  "spatial_preprocessing_mask": "recover historical ROI crop in original by template matching -> crop mask -> same square padding dimensions with background zero -> nearest-neighbor resize 128 -> binarize",
+  "target_layer": "densenet.features.denseblock4",
+  "gradcam_class_policy": "predicted_class",
+  "heatmap_normalization": "relu_per_case_minmax_before_bicubic_resize",
+  "topk_iou_dice": [
+    10,
+    20,
+    30
+  ],
+  "mask_bbox_margin_px": 0,
+  "overlay_alpha": 0.42,
+  "crop_match_ok_threshold": 0.98,
+  "preliminary_refs": [
+    "61489_300481_2-11-2020_DSC_0086",
+    "1344997_300481_19-10-2020_DSC_0215",
+    "133662-290208-300481-01",
+    "198953-280611-300481-01",
+    "968073-070710-300481-01"
+  ],
+  "anti_leakage": "Grad-CAM vs mask metrics are post-hoc diagnostics only and are not used to choose model, checkpoint, target layer, target class, ROI margin, top-k, normalization, hyperparameters, or training decisions."
+}

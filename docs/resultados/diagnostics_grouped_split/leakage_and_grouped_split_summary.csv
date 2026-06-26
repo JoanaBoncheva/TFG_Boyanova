@@ -1,0 +1,47 @@
+table_id,record_id,metric,split,group_id,total,class0,class1,percent_class1,groups,images_involved,train,val,test,labels_or_stages,splits,value,source_file,notes
+excel_matching,paired_images,Imagenes emparejadas con Excel y usadas en el split,,,,,,,,,,,,,,505,docs/auditoria/10_tabla_leakage_memoria.md,Historical pre-grouped leakage audit.
+excel_matching,excel_rows_without_image,Filas del Excel sin imagen ROI emparejada,,,,,,,,,,,,,,11,docs/auditoria/10_tabla_leakage_memoria.md,Historical pre-grouped leakage audit.
+prefix_groups,total_groups,Grupos/pacientes inferidos totales por prefijo de Referencia,,,,,,,329,,,,,,,329,docs/auditoria/10_tabla_leakage_memoria.md,group_id inferred from first numeric prefix.
+prefix_groups,single_image_groups,Grupos con una sola imagen,,,,,,,232,,,,,,,232,docs/auditoria/10_tabla_leakage_memoria.md,group_id inferred from first numeric prefix.
+prefix_groups,multi_image_groups,Grupos con dos o mas imagenes,,,,,,,97,,,,,,,97,docs/auditoria/10_tabla_leakage_memoria.md,group_id inferred from first numeric prefix.
+prefix_groups,multi_image_single_split,Grupos con dos o mas imagenes que permanecen en un unico split,,,,,,,50,,,,,,,50,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split.
+prefix_groups,crossed_groups,Grupos con imagenes repartidas en dos o mas splits,,,,,,,47,,,,,,,47,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split leakage risk.
+prefix_groups,crossed_group_images,Imagenes pertenecientes a grupos cruzados,,,,,,,,156,,,,,,156,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split leakage risk.
+old_split_distribution,train,Split actual reconstruido,train,,353,219,134,38.0,242,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Image-level stratified split without groups.
+old_split_distribution,val,Split actual reconstruido,val,,76,47,29,38.2,70,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Image-level stratified split without groups.
+old_split_distribution,test,Split actual reconstruido,test,,76,47,29,38.2,68,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Image-level stratified split without groups.
+old_split_guardrail,crossed_splits,Grupos cruzando splits,,,,,,,47,,,,,,,47,docs/auditoria/11_grouped_split_proposal.md,Image-level stratified split without groups.
+old_split_guardrail,crossed_test,Grupos cruzando test,,,,,,,28,,,,,,,28,docs/auditoria/11_grouped_split_proposal.md,Image-level stratified split without groups.
+crossing_breakdown,train_val,Tipo de cruce entre particiones,,,,,,,19,56,,,,,,,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split.
+crossing_breakdown,train_test,Tipo de cruce entre particiones,,,,,,,21,59,,,,,,,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split.
+crossing_breakdown,val_test,Tipo de cruce entre particiones,,,,,,,3,8,,,,,,,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split.
+crossing_breakdown,train_val_test,Tipo de cruce entre particiones,,,,,,,4,33,,,,,,,docs/auditoria/10_tabla_leakage_memoria.md,pre-grouped split.
+test_crossing,groups_test_and_dev,Grupos con alguna imagen en test y otra en train y/o val,,,,,,,28,100,,,,,,,docs/auditoria/10_tabla_leakage_memoria.md,Directly affects hold-out test in pre-grouped protocol.
+all_three_splits,30745,Casos cruzados por grupo inferido,,30745,16,,,,,,10,3,3,1|2,train|val|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+all_three_splits,57644,Casos cruzados por grupo inferido,,57644,7,,,,,,5,1,1,1,train|val|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+all_three_splits,175394,Casos cruzados por grupo inferido,,175394,6,,,,,,4,1,1,1|2,train|val|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+all_three_splits,19909,Casos cruzados por grupo inferido,,19909,4,,,,,,2,1,1,1,train|val|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+train_test_examples,172817,Casos cruzados por grupo inferido,,172817,10,,,,,,8,0,2,2,train|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+train_test_examples,130742,Casos cruzados por grupo inferido,,130742,4,,,,,,3,0,1,1,train|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+train_test_examples,192853,Casos cruzados por grupo inferido,,192853,4,,,,,,3,0,1,2,train|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+train_test_examples,821369,Casos cruzados por grupo inferido,,821369,4,,,,,,3,0,1,1,train|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+train_test_examples,127513,Casos cruzados por grupo inferido,,127513,3,,,,,,1,0,2,2,train|test,,docs/auditoria/10_tabla_leakage_memoria.md,Example inferred group crossing split boundaries.
+grouped_split_distribution,train,Split agrupado oficial/propuesto,train,,354,219,135,38.1,229,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Official manifest data_splits/grouped_split_20260523_161200.csv.
+grouped_split_distribution,val,Split agrupado oficial/propuesto,val,,75,47,28,37.3,50,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Official manifest data_splits/grouped_split_20260523_161200.csv.
+grouped_split_distribution,test,Split agrupado oficial/propuesto,test,,76,47,29,38.2,50,,,,,,,,docs/auditoria/11_grouped_split_proposal.md,Official manifest data_splits/grouped_split_20260523_161200.csv.
+grouped_split_guardrail,crossed_splits,Grupos cruzando splits,,,,,,,0,,,,,,,0,docs/auditoria/11_grouped_split_proposal.md,Official grouped split guardrail.
+grouped_split_guardrail,crossed_test,Grupos cruzando test,,,,,,,0,,,,,,,0,docs/auditoria/11_grouped_split_proposal.md,Official grouped split guardrail.
+old_vs_grouped,images_evaluated,images_evaluated,,,,,,,,,,,,,,505|505,docs/auditoria/11_grouped_split_proposal.md,Split actual vs split agrupado both use 505 images.
+old_vs_grouped,total_groups,total_groups,,,,,,,,,,,,,,329|329,docs/auditoria/11_grouped_split_proposal.md,Split actual vs split agrupado.
+old_vs_grouped,multi_image_groups,multi_image_groups,,,,,,,,,,,,,,97|97,docs/auditoria/11_grouped_split_proposal.md,Split actual vs split agrupado.
+old_vs_grouped,crossed_splits,crossed_splits,,,,,,,,,,,,,,47|0,docs/auditoria/11_grouped_split_proposal.md,Old split vs grouped split.
+old_vs_grouped,crossed_test,crossed_test,,,,,,,,,,,,,,28|0,docs/auditoria/11_grouped_split_proposal.md,Old split vs grouped split.
+old_vs_grouped,mixed_label_groups,mixed_label_groups,,,,,,,,,,,,,,8|8,docs/auditoria/11_grouped_split_proposal.md,Mixed-label groups kept inside a single split under grouped protocol.
+mixed_label_group,109257,Grupo con labels mixtos,,109257,2,,,,,,,,,[0|1],train,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,1240571,Grupo con labels mixtos,,1240571,4,,,,,,,,,[0|1],val,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,175394,Grupo con labels mixtos,,175394,6,,,,,,,,,[0|1],test,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,255168,Grupo con labels mixtos,,255168,4,,,,,,,,,[0|1],train,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,30745,Grupo con labels mixtos,,30745,16,,,,,,,,,[0|1],train,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,385091,Grupo con labels mixtos,,385091,3,,,,,,,,,[0|1],train,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,424155,Grupo con labels mixtos,,424155,4,,,,,,,,,[0|1],val,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
+mixed_label_group,81679,Grupo con labels mixtos,,81679,2,,,,,,,,,[0|1],val,,docs/auditoria/11_grouped_split_proposal.md,Grouped split keeps whole group in one split.
